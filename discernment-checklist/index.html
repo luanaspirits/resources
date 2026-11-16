@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Discernment Checklist | Luana Spirits</title>
+<meta name="description" content="A divine feminine's checklist for vetting new connections with love and discernment. From a live coaching call inside the Spiritual Love Healing Academy.">
+<meta property="og:title" content="The Discernment Checklist">
+<meta property="og:description" content="Slow down, watch closely, and let their actions earn their place close to your heart.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://resources.luanaspirits.com/discernment-checklist/">
+<meta name="theme-color" content="#1a0a20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #1a0a20; --plum: #2a1233; --plum2: #3d1f47; --plum3: #5b2f6b;
+    --violet: #8b5fa8; --lav: #c9b3d9; --gold: #c9a55f; --gold2: #e3c27f;
+    --text: #efe4f3; --soft: #bfaec8; --line: rgba(227,194,127,.22);
+    --card: rgba(255,255,255,.045);
+    --green: #9fd6a8; --red: #f0a3a3;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+    --mono: 'DM Mono', ui-monospace, Menlo, monospace;
+  }
+
+  /* Base */
+  * { box-sizing: border-box; }
+  html { background: var(--bg); scroll-behavior: smooth; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 300 17px/1.7 var(--sans); color: var(--text);
+    background: radial-gradient(ellipse at 20% 0%, #4a2458 0%, var(--plum) 40%, var(--bg) 100%) fixed var(--bg);
+  }
+  b, strong { font-weight: 500; color: var(--gold2); }
+  em { font-family: var(--serif); font-style: italic; }
+  a { color: var(--gold2); }
+  p { margin: 0; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; text-wrap: balance; margin: 0; }
+  h2 { font-size: clamp(28px, 5.4vw, 38px); line-height: 1.15; }
+  h2 em { color: var(--gold2); }
+  h3 { font-size: 21px; color: #fff; line-height: 1.3; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--gold2); outline-offset: 2px; }
+
+  /* Stars */
+  #stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+  .star { position: absolute; border-radius: 50%; background: #fff; animation: tw 4s infinite ease-in-out; }
+  @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: .9 } }
+  @media (prefers-reduced-motion: reduce) {
+    .star { animation: none; opacity: .5 }
+    html { scroll-behavior: auto }
+    * { transition: none !important; }
+  }
+
+  /* Layout */
+  .wrap { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; padding-inline: 20px; }
+  section { padding-block: 40px; }
+  .stack { display: flex; flex-direction: column; gap: 16px; }
+  .head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+  .eyebrow, .label { font-family: var(--mono); font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold2); }
+  .label { font-size: 11px; letter-spacing: 2px; }
+  .rule { height: 2px; background: linear-gradient(90deg, var(--gold), var(--violet) 60%, transparent); }
+  .soft { color: var(--soft); }
+
+  /* Hero */
+  .hero { text-align: center; padding-top: 70px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .hero h1 { font-size: clamp(42px, 9vw, 72px); line-height: 1.02; }
+  .hero h1 em { color: var(--gold2); display: block; }
+  .tagline { font-family: var(--serif); font-style: italic; color: var(--lav); font-size: clamp(18px, 3.4vw, 22px); max-width: 34ch; line-height: 1.45; }
+  .sigil { font-size: 28px; color: var(--gold2); letter-spacing: 14px; }
+
+  .thesis { font-family: var(--serif); font-size: clamp(25px, 4.8vw, 34px); line-height: 1.3; text-align: center; color: #fff; max-width: 22ch; margin: 8px auto; }
+  .thesis em { color: var(--gold2); }
+  .thesis::before, .thesis::after { content: "\2726"; display: block; font: 14px var(--sans); color: var(--gold2); margin: 12px 0; }
+
+  .note { border-left: 3px solid var(--violet); background: rgba(139,95,168,.14); padding: 18px 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .note .label { color: var(--lav); }
+
+  /* Rules */
+  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 0 0 22px 56px; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font: 18px var(--serif); color: var(--plum); background: var(--gold2); }
+  ol.steps li:not(:last-child)::after { content: ""; position: absolute; left: 18px; top: 42px; bottom: 4px; width: 2px; background: linear-gradient(var(--gold2), var(--violet)); opacity: .5; }
+  ol.steps .v { font: 19px/1.35 var(--serif); color: #fff; padding-top: 5px; margin-bottom: 4px; }
+  ol.steps .d { color: var(--soft); font-size: 16px; }
+
+  /* Forms and buttons */
+  input[type=text], select {
+    width: 100%; font: inherit; font-size: 16px; color: var(--text);
+    background: rgba(26,10,32,.55); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  }
+  select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--gold2) 50%), linear-gradient(135deg, var(--gold2) 50%, transparent 50%); background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
+  select option { background: var(--plum); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 500 15.5px var(--sans); letter-spacing: .5px; color: #fff; text-decoration: none; background: linear-gradient(135deg, var(--gold), var(--violet)); border: 0; border-radius: 40px; padding: 12px 24px; cursor: pointer; box-shadow: 0 8px 30px rgba(201,165,95,.22); transition: transform .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.ghost { background: transparent; border: 1px solid var(--line); box-shadow: none; color: var(--text); }
+  .btn.small { padding: 9px 16px; font-size: 14px; }
+  .btn.big { padding: 16px 32px; font-size: 16.5px; }
+  .linkbtn { background: none; border: 0; color: var(--soft); cursor: pointer; font: 13.5px var(--sans); text-decoration: underline; padding: 0; }
+  .linkbtn:hover { color: var(--gold2); }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .center { justify-content: center; }
+  .status { font-family: var(--mono); font-size: 12px; color: var(--green); min-height: 18px; }
+
+  /* Person panel */
+  .person { display: flex; flex-direction: column; gap: 14px; background: linear-gradient(160deg, var(--plum2), rgba(91,47,107,.35)); border: 1px solid rgba(227,194,127,.45); border-radius: 18px; padding: 20px; }
+  .person .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 560px) { .person .grid { grid-template-columns: 1fr; } }
+  .person .field { display: flex; flex-direction: column; gap: 6px; }
+
+  /* Sticky tally */
+  .tally { position: sticky; top: 0; z-index: 5; margin-top: 18px; padding: 10px 14px; border-radius: 14px; background: rgba(26,10,32,.9); backdrop-filter: blur(10px); border: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-family: var(--mono); font-size: 12.5px; letter-spacing: 1px; }
+  .tally .who { color: #fff; font-family: var(--serif); font-size: 15px; letter-spacing: 0; }
+  .tally .g { color: var(--green); } .tally .w { color: var(--lav); } .tally .r { color: var(--red); }
+  .bar { flex: 1 1 140px; height: 6px; border-radius: 6px; background: rgba(255,255,255,.08); overflow: hidden; display: flex; }
+  .bar i { display: block; height: 100%; transition: width .3s; }
+  .bar .bg { background: var(--green); } .bar .br { background: var(--red); }
+
+  /* Suits and items */
+  .suit { margin-top: 44px; }
+  .suit-head { display: grid; grid-template-columns: 54px 1fr; gap: 14px; align-items: center; margin-bottom: 16px; }
+  .suit-ic { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: var(--plum3); color: var(--gold2); font-size: 24px; box-shadow: 0 0 24px rgba(227,194,127,.18); }
+  .suit-head h2 { font-size: clamp(24px, 4.6vw, 30px); }
+  .suit-head p { color: var(--soft); font-size: 15.5px; grid-column: 1 / -1; }
+
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 12px; transition: border-color .25s, background .25s; }
+  .item.is-g { border-color: rgba(159,214,168,.55); background: rgba(159,214,168,.06); }
+  .item.is-r { border-color: rgba(240,163,163,.6); background: rgba(240,163,163,.07); }
+  .item .top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .deal { font-family: var(--mono); font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; background: rgba(240,163,163,.15); color: var(--red); border: 1px solid rgba(240,163,163,.35); }
+  .q { font-family: var(--serif); font-style: italic; color: var(--lav); font-size: 17px; }
+  .test { background: rgba(26,10,32,.45); border-radius: 12px; padding: 12px 14px; font-size: 15.5px; }
+  .test .label, .flags .label { display: block; margin-bottom: 2px; font-size: 10.5px; }
+  .flags { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 15px; }
+  @media (max-width: 560px) { .flags { grid-template-columns: 1fr; } }
+  .flags div { padding: 10px 12px; border-radius: 10px; }
+  .flags .gf { background: rgba(159,214,168,.08); border: 1px solid rgba(159,214,168,.25); }
+  .flags .rf { background: rgba(240,163,163,.08); border: 1px solid rgba(240,163,163,.25); }
+  .gf .label { color: var(--green); } .rf .label { color: var(--red); }
+  .item input[type=text] { font-size: 15px; padding: 8px 12px; }
+
+  .choice { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choice button { font: 400 14.5px var(--sans); color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 30px; padding: 8px 16px; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+  .choice button:hover { border-color: var(--gold2); }
+  .choice button[aria-pressed=true] { color: var(--plum); }
+  .choice button[aria-pressed=true][data-v=g] { background: var(--green); border-color: var(--green); }
+  .choice button[aria-pressed=true][data-v=w] { background: var(--lav); border-color: var(--lav); }
+  .choice button[aria-pressed=true][data-v=r] { background: var(--red); border-color: var(--red); }
+
+  .add { display: flex; gap: 8px; flex-wrap: wrap; }
+  .add input { flex: 1 1 240px; }
+
+  /* Verdict */
+  .verdict { text-align: center; border-radius: 22px; border: 1px solid rgba(227,194,127,.45); padding: 34px 22px; background: linear-gradient(160deg, var(--plum2), rgba(91,47,107,.35)); display: flex; flex-direction: column; gap: 14px; align-items: center; }
+  .verdict .icon { font-size: 44px; color: var(--gold2); line-height: 1; }
+  .verdict h2 { max-width: 20ch; }
+  .verdict p { max-width: 52ch; color: var(--soft); }
+  .confirm { display: flex; flex-direction: column; gap: 10px; align-items: center; padding: 14px; border-radius: 12px; background: rgba(26,10,32,.5); border: 1px solid var(--line); }
+
+  ul.marks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
+  ul.marks li { position: relative; padding-left: 28px; }
+  ul.marks li::before { content: "\2726"; position: absolute; left: 0; color: var(--gold2); font-size: 14px; line-height: 1.9; }
+
+  /* Membership CTA */
+  .cta { position: relative; text-align: center; border-radius: 24px; border: 1px solid rgba(227,194,127,.5); padding: 46px 24px; background: radial-gradient(ellipse at 50% 0%, rgba(201,165,95,.22), transparent 60%), linear-gradient(170deg, var(--plum2), var(--bg)); display: flex; flex-direction: column; align-items: center; gap: 18px; box-shadow: 0 0 60px rgba(201,165,95,.12); }
+  .cta h2 { max-width: 20ch; }
+  .cta > p { max-width: 54ch; color: var(--soft); }
+  .cta ul.marks { text-align: left; max-width: 46ch; }
+  .cta .sign { font-family: var(--serif); font-style: italic; color: var(--lav); font-size: 19px; }
+
+  footer { position: relative; z-index: 1; text-align: center; padding-block: 40px 80px; color: var(--soft); font-size: 14px; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  footer .sig { font: 26px var(--serif); color: var(--gold2); }
+  .fine { font-size: 12.5px; max-width: 60ch; line-height: 1.6; opacity: .85; }
+
+  /* Print / save as PDF */
+  @media print {
+    :root { --text: #222; --soft: #555; --line: #ccc; --card: #fff; --gold2: #8a6a2c; --lav: #5b2f6b; }
+    body, html { background: #fff !important; color: #222; font-size: 13px; }
+    h1, h2, h3, .thesis, .verdict h2 { color: #2a1233 !important; }
+    #stars, .no-print, .choice, .tally, .add, .linkbtn, .cta, .verdict .row, .confirm { display: none !important; }
+    .item, .verdict, .person, .note { background: #fff !important; border-color: #ccc !important; break-inside: avoid; box-shadow: none; }
+    .item.is-g { border-left: 6px solid #4a9a58 !important; } .item.is-r { border-left: 6px solid #c0504d !important; }
+    .print-mark { display: block !important; font-family: var(--mono); font-size: 12px; }
+    .item input[type=text] { border: 0; padding: 0; color: #222; background: none; }
+    section { padding-block: 16px; }
+  }
+  .print-mark { display: none; }
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+
+<header class="wrap hero">
+  <div class="eyebrow">Spiritual Love Healing Academy &middot; Live Call Resource</div>
+  <h1>The Discernment <em>Checklist</em></h1>
+  <p class="tagline">For the next time someone new shows up with big words and big energy. Slow down, watch closely, and let their actions earn their place close to your heart.</p>
+  <div class="sigil" aria-hidden="true">&#9734;&#9790;&#9734;</div>
+</header>
+
+<main class="wrap">
+
+  <!-- Read this first -->
+  <section class="stack">
+    <div class="head">
+      <div class="eyebrow">Read this first</div>
+      <h2>You were never <em>too much.</em></h2>
+      <div class="rule"></div>
+    </div>
+    <p>If you have ever walked away from a connection wondering <em>"Was I too needy? Did I ask for too much?"</em>, this checklist is for you.</p>
+    <p>Wanting reassurance, consistency and closeness is not a flaw to fix. It is information. It tells you exactly what kind of emotional capacity your person needs to have.</p>
+    <p class="thesis">You can't be too much for the right person. <em>They signed up for the full package.</em></p>
+    <p>Here is something beautiful about how attachment works: when a heart that has known inconsistency finally receives steady, unconditional security, it starts to relax. Over time it actually needs less reassurance, not more. So the healing isn't about needing people less. It's about choosing people who can hold you.</p>
+    <div class="note">
+      <span class="label">Why a checklist?</span>
+      <p>At the start of a new connection your body is flooded with excitement, chemistry and hope. That is exactly when it's easiest to overlook the things that matter. And people are usually on their very best behavior in the beginning, which means anything that slips now is real data.</p>
+      <p>Vetting someone isn't cold or toxic. You are opening your heart, and not everyone has earned access to it yet. Protecting it is a deeply responsible, self-loving thing to do.</p>
+    </div>
+  </section>
+
+  <!-- Rules -->
+  <section>
+    <div class="head">
+      <div class="eyebrow">How to use it</div>
+      <h2>The <em>Queen of Swords</em> rules</h2>
+      <div class="rule"></div>
+      <p class="soft">She doesn't hand anyone the answer key. She observes, she listens, and she decides with clear eyes.</p>
+    </div>
+    <ol class="steps">
+      <li><div class="v">Go slow, even when they come in fast.</div><div class="d">Love-bombing burns hot and early. Someone who means what they say will still mean it months from now. Time is your best test.</div></li>
+      <li><div class="v">Observe. Don't announce.</div><div class="d">You don't need to tell them they're being vetted. Just notice how they answer, react and act.</div></li>
+      <li><div class="v">Write it down. Literally.</div><div class="d">It might feel a little extra. It isn't. Notes protect you from chemistry rewriting what really happened.</div></li>
+      <li><div class="v">Test with real needs, never games.</div><div class="d">A healthy "test" is simply you expressing a genuine need, feeling or desire, then watching what they do with it.</div></li>
+      <li><div class="v">Every box before they come closer.</div><div class="d">Let them pass the whole list before you fully commit or let them deeper into your life.</div></li>
+      <li><div class="v">Early fails count double.</div><div class="d">If they can't show up well while on their best behavior, you already have your answer. Thank you, next.</div></li>
+    </ol>
+  </section>
+
+  <!-- Checklist -->
+  <section id="checklist">
+    <div class="head">
+      <div class="eyebrow">Your checklist</div>
+      <h2>Run them through <em>the list</em></h2>
+      <div class="rule"></div>
+      <p class="soft">Mark each quality as you observe it. "Still watching" is a perfectly good answer. Everything saves automatically on this device, and you can keep a separate checklist for each person.</p>
+    </div>
+
+    <div class="person no-print-controls">
+      <div class="grid">
+        <div class="field">
+          <label class="label" for="whoInput">Who are you observing?</label>
+          <input id="whoInput" type="text" placeholder="A first name or nickname" autocomplete="off" maxlength="40">
+        </div>
+        <div class="field no-print">
+          <label class="label" for="personSelect">Your saved checklists</label>
+          <select id="personSelect"></select>
+        </div>
+      </div>
+      <div class="row no-print">
+        <button class="btn small" type="button" id="newPerson">+ Start a new person</button>
+        <span class="status" id="saveStatus" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="tally" aria-live="polite">
+      <span class="who" id="tWho">Someone new</span>
+      <span class="g" id="tG"></span>
+      <span class="w" id="tW"></span>
+      <span class="r" id="tR"></span>
+      <div class="bar" aria-hidden="true"><i class="bg" id="bG"></i><i class="br" id="bR"></i></div>
+    </div>
+
+    <div id="suits"></div>
+
+    <div class="suit">
+      <div class="suit-head">
+        <div class="suit-ic" aria-hidden="true">&#9825;</div>
+        <div><div class="label">Your own non-negotiables</div><h2>What <em>you</em> need</h2></div>
+        <p>Every heart is different. Add the things that make <em>you</em> feel loved and safe. Love holding hands at a red light? Want someone who's proud to be seen with you? If it matters to you, it belongs here, and someone who doesn't want to give it isn't your person. These stay on your list for everyone you check.</p>
+      </div>
+      <div id="custom"></div>
+      <form class="add" id="addForm">
+        <input type="text" id="addText" placeholder="e.g. Loves affection as much as I do" autocomplete="off" maxlength="80" aria-label="Add your own quality">
+        <button class="btn" type="submit">Add to my list</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Verdict -->
+  <section>
+    <div class="verdict">
+      <div class="icon" aria-hidden="true" id="vIcon">&#9734;</div>
+      <div class="eyebrow" id="vEyebrow">Your reading of them</div>
+      <h2 id="vTitle">Start observing.</h2>
+      <p id="vText">Mark what you notice as the connection unfolds. Your verdict will appear here.</p>
+      <div class="row center">
+        <button class="btn" type="button" id="downloadBtn">Download my results</button>
+        <button class="btn ghost" type="button" id="printBtn">Print or save as PDF</button>
+        <button class="btn ghost" type="button" id="copyBtn">Copy my notes</button>
+      </div>
+      <div class="row center">
+        <button class="linkbtn" type="button" id="resetBtn">Reset this checklist</button>
+        <button class="linkbtn" type="button" id="deleteBtn">Delete this person</button>
+      </div>
+      <div class="status" id="actionStatus" aria-live="polite"></div>
+      <div class="confirm" id="confirmBox" hidden>
+        <p id="confirmText"></p>
+        <div class="row center">
+          <button class="btn small" type="button" id="confirmYes">Yes</button>
+          <button class="btn ghost small" type="button" id="confirmNo">Keep it</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reminders -->
+  <section class="stack">
+    <div class="head">
+      <div class="eyebrow">For the 3am moments</div>
+      <h2>Come back here when <em>you doubt yourself</em></h2>
+      <div class="rule"></div>
+    </div>
+    <ul class="marks">
+      <li><b>Their inconsistency is not your wound.</b> If someone opens with huge love and future talk, then goes hot and cold, the confusion you feel is a completely normal response. Anyone would feel it.</li>
+      <li><b>You are allowed to need people.</b> We are human. We co-regulate. Be gentle with labels like "codependent" unless a professional has actually given you one. Shame never healed anyone.</li>
+      <li><b>When the room is shaking, trust the shaking.</b> If their words and actions don't match and they tell you it's all in your head, believe your nervous system.</li>
+      <li><b>Every connection that hurt you also taught you.</b> Knowing exactly what you don't want shows you exactly what you need. That clarity makes it easier for the right person to find you.</li>
+      <li><b>Hold out for the love that heals.</b> Long-term, consistent, soul aligned, values aligned. You are allowed to use your head and your heart to choose it.</li>
+      <li><b>Missing their presence at night?</b> Put on something soothing as you fall asleep, like the Violet Flame meditation on my YouTube (ad-free if you can, so nothing jolts you awake). Let a gentle presence keep you company while your body relearns safety.</li>
+    </ul>
+    <div class="note">
+      <span class="label">Bring it to the next live call</span>
+      <p>Met someone new and want a second set of eyes? Bring what you noticed to our next live coaching call inside the Academy and we'll look at it together, with love and with discernment.</p>
+    </div>
+  </section>
+
+  <!-- Soul Path Membership CTA -->
+  <section>
+    <div class="cta">
+      <div class="eyebrow">Want 1:1 support?</div>
+      <h2>Walk this path <em>with me.</em></h2>
+      <p>This checklist helps you see someone clearly. Sometimes you want more than a checklist. You want someone who can read the energy with you as the connection unfolds, month by month, and help you choose with total clarity.</p>
+      <p>That's what <strong>The Soul Path Membership</strong> is for. It's my monthly 1:1 container for divine feminines who are truly committed to their journey.</p>
+      <ul class="marks">
+        <li>A deep, personal 1:1 reading with me every month, starting with your Union Blueprint</li>
+        <li>Bring me a new connection and we'll look at their energy, their capacity and your path together</li>
+        <li>Swap a month's reading for a 1:1 coaching call when you need guidance more than answers</li>
+        <li>Weekly live Q&amp;A calls and the Premium Academy included</li>
+      </ul>
+      <a class="btn big" href="https://readings.luanaspirits.com/membership/" target="_blank" rel="noopener">Explore the Soul Path Membership</a>
+      <p class="sign">Founding spots are limited. I'd love to walk with you.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="sig">With love, Luana</div>
+  <div class="label">Luana Spirits &middot; Spiritual Love Healing Academy</div>
+  <p class="fine">This checklist is a tool for self-reflection and discernment. Your answers are stored only in this browser on this device and are never sent anywhere. If you ever feel unsafe in a relationship, please reach out to someone you trust or a local support service.</p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Content ---------- */
+  var SUITS = [
+    { icon: '&#9733;', tag: 'Pentacles &middot; Their actions', title: 'Do they <em>show up?</em>',
+      intro: 'Words are easy. Pentacles are the 3D proof: the small, practical, consistent actions that show you are part of their daily life.',
+      items: [
+        { id: 'consistent', name: 'Consistent', deal: true,
+          q: 'Do they do what they say, when they say they will?',
+          test: 'Simply keep track. If they say the date is Thursday, does Thursday happen? If they say they\'ll text tonight, do they?',
+          g: 'Follows through without reminders. Plans hold. You never have to wonder.',
+          r: 'Flaky. Cancels or reschedules last minute. Disappears, then reappears like nothing happened.' },
+        { id: 'remembers', name: 'Listens and remembers',
+          q: 'When you tell them what matters to you, does it stick?',
+          test: 'The one-time ask. Mention something small you\'d love, just once ("I\'d love flowers when you pick me up"). Don\'t remind them. Then notice.',
+          g: 'They remember and follow through. They heard you, held it, and acted on it.',
+          r: 'You have to repeat yourself to be heard, or what you said clearly never comes back.' },
+        { id: 'devotion', name: 'Small daily devotion',
+          q: 'Do little things show you\'re on their mind?',
+          test: 'Watch for the unprompted moments: your favorite coffee, a check-in on the day you were nervous about, remembering your friend\'s name.',
+          g: '"I thought of you." Small, thoughtful, consistent gestures without needing to be asked.',
+          r: 'Grand gestures only when it suits them, or lots of beautiful words with very little action.' }
+      ] },
+    { icon: '&#9829;', tag: 'Cups &middot; Their heart', title: 'Can they <em>hold you?</em>',
+      intro: 'Think shot glass versus gallon. Some people only have the capacity for a tiny sip of emotion before they overflow. You need someone whose cup is as big as yours.',
+      items: [
+        { id: 'capacity', name: 'Emotional capacity', deal: true,
+          q: 'Is your need for reassurance a joy to them, or a burden?',
+          test: 'Let a real feeling show early. Feeling sad, tired, a little insecure? Say so. Then see how they respond.',
+          g: 'They lean in. They take joy in being there for you. Your feelings make them feel closer, not cornered.',
+          r: 'You start to feel like a burden. They shut down, pull away, or call you "too much."' },
+        { id: 'closeness', name: 'Welcomes closeness',
+          q: 'Do they love affection and connection as much as you do?',
+          test: 'Notice the flow of giving and receiving. Holding hands, cuddling, long calls, little texts. Is it mutual and easy?',
+          g: 'Affection flows both ways. They are proud to be close to you, in private and in public.',
+          r: '"I\'m just not an affectionate person," especially from someone who was very affectionate when they were winning you over.' },
+        { id: 'ownership', name: 'Positive ownership',
+          q: 'Do they treat you as part of their world?',
+          test: 'Watch their decisions: plans, time, money, the people in their life. Do they consider you without being prompted? (This concept is taught by Teal Swan.)',
+          g: '"Would you like that? How would that land for you?" You are in their bubble, and your needs naturally matter to them.',
+          r: 'They live in their own bubble. You find out about decisions that affect you after they\'re made.' }
+      ] },
+    { icon: '&#9876;', tag: 'Swords &middot; Their mind and words', title: 'Can they <em>meet you</em> in conversation?',
+      intro: 'Swords show maturity of the mind: how someone communicates, receives feedback, and cares about people beyond themselves.',
+      items: [
+        { id: 'feedback', name: 'Takes feedback', deal: true,
+          q: 'What happens when you tell them something hurt?',
+          test: 'Gently say: "Hey, what you did there kind of hurt my feelings." Then stay quiet and watch.',
+          g: '"I\'m so sorry. What hurt? Tell me more." Curiosity, accountability, repair.',
+          r: 'Defensive. Denies it happened. Flips it back on you. If this happens on a first date: next.' },
+        { id: 'empathy', name: 'Empathy',
+          q: 'Do they care about other people\'s experiences?',
+          test: 'Bring up something hard someone else is going through: a friend\'s struggle, or a story in the news affecting real people. Notice their response.',
+          g: 'Compassion and curiosity, even for people they\'ve never met.',
+          r: 'Cold, dismissive, or they immediately make it about themselves.' },
+        { id: 'communication', name: 'Clear, honest communication',
+          q: 'Can they give you clarity when you ask for it?',
+          test: 'State one simple, clear need. "It would mean a lot to hear that you want to see me." That\'s it.',
+          g: 'They give you clarity easily and warmly. Asking for it feels safe.',
+          r: 'Your need for clarity gets called "control" or "pressure." Watch for therapy language used as a weapon to make you the problem.' }
+      ] },
+    { icon: '&#10022;', tag: 'Wands &middot; Their energy and pace', title: 'Is their fire <em>steady?</em>',
+      intro: 'Wands are passion and momentum. You want warmth that builds and holds, not a blaze that burns out and leaves you questioning your sanity.',
+      items: [
+        { id: 'pace', name: 'Paced, not love-bombing',
+          q: 'Does their intensity match how well they actually know you?',
+          test: 'The intentional delay. Early on, when they want to come over, say "Actually I\'m really tired tonight. Can we do another day?" See what happens next.',
+          g: 'Respectful and understanding, and still just as warm and consistent the next day.',
+          r: 'Sulking, pressure, or going cold. Or future plans and soulmate talk in week one, before they truly know you.' },
+        { id: 'congruent', name: 'Congruent', deal: true,
+          q: 'Do their words, actions and energy all match?',
+          test: 'Compare. On the phone vs in person. Late at night vs daytime. A good week vs a hard week.',
+          g: 'One consistent person. What they say they feel is exactly how they treat you.',
+          r: '"You\'re everything I want" at night, a stranger in person. Sweet one moment, condescending the next.' },
+        { id: 'public', name: 'Same energy everywhere',
+          q: 'Who are they in different settings?',
+          test: 'Take them to different places: a quiet cafe, a busy event, around your friends. Watch how their energy shifts.',
+          g: 'Kind to staff, includes you, proud to be with you. The same person in every room.',
+          r: 'A different person in public. Rude to others. Ignores or hides you around people.' },
+        { id: 'moon', name: 'To the moon and back',
+          q: 'Will they show up when life gets hard?',
+          test: 'Notice how they respond the first time something goes wrong for you: a stressful day, car trouble, a family moment.',
+          g: '"We\'ll figure this out together." Willing to go above and beyond, even if it\'s just emotional support.',
+          r: 'They vanish, get irritated, or only show up when things are fun.' }
+      ] },
+    { icon: '&#9737;', tag: 'Ten of Cups &middot; The long term', title: 'Is this the love you <em>want to build?</em>',
+      intro: 'Not minutes of happiness. A lifetime of it. Picture growing old together, dancing in the living room while the grandkids watch.',
+      items: [
+        { id: 'rolemodel', name: 'The role-model test',
+          q: 'If a child were watching this relationship, is this the love you\'d want to model?',
+          test: 'Ask yourself honestly, whether or not you ever plan to have children. Would you want someone you love to copy this dynamic?',
+          g: 'Yes, without hesitation. It\'s affectionate, patient, committed and safe.',
+          r: 'You\'d quietly hope they never learn from it.' },
+        { id: 'vision', name: 'Shared long-term vision',
+          q: 'Do they want what you want, and act like it?',
+          test: 'Notice how they talk about commitment, family and the future, and whether their actions back it up. Notice the energy of the people closest to them too.',
+          g: 'Long-term, soul aligned, values aligned. Their actions keep proving their words.',
+          r: 'They want the benefits of a relationship without the work that goes into one.' }
+      ] }
+  ];
+  var BASE = [];
+  SUITS.forEach(function (s) { BASE = BASE.concat(s.items); });
+  var LABEL = { g: 'Green flag', w: 'Still watching', r: 'Red flag' };
+
+  /* ---------- Helpers ---------- */
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function uid(p) { return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  function flash(el, msg) { el.textContent = msg; clearTimeout(el._t); el._t = setTimeout(function () { el.textContent = ''; }, 2600); }
+
+  /* ---------- State (saved in this browser only) ---------- */
+  var KEY = 'luana-discernment-checklist-v2';
+  function blankPerson() { return { id: uid('p'), who: '', marks: {}, notes: {}, updated: Date.now() }; }
+  function load() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY));
+      if (s && s.people && s.people.length) return s;
+    } catch (e) {}
+    var p = blankPerson();
+    return { current: p.id, people: [p], custom: [] };
+  }
+  var state = load();
+  var storageOK = true;
+  function save() {
+    current().updated = Date.now();
+    try { localStorage.setItem(KEY, JSON.stringify(state)); storageOK = true; flash($('saveStatus'), '✓ Saved on this device'); }
+    catch (e) { storageOK = false; $('saveStatus').textContent = 'Saving is turned off in this browser. Use Download to keep your results.'; }
+  }
+  function current() {
+    for (var i = 0; i < state.people.length; i++) if (state.people[i].id === state.current) return state.people[i];
+    state.current = state.people[0].id; return state.people[0];
+  }
+  function allItems() { return BASE.concat(state.custom.map(function (c) { return { id: c.id, name: c.name, custom: true }; })); }
+  function displayName(p) { return (p.who || '').trim() || 'Someone new'; }
+
+  /* ---------- Rendering ---------- */
+  function choiceHTML(id, name) {
+    return '<div class="choice" role="group" aria-label="Mark ' + esc(name) + '">' +
+      '<button type="button" data-id="' + id + '" data-v="g" aria-pressed="false">&#10003; Green flag</button>' +
+      '<button type="button" data-id="' + id + '" data-v="w" aria-pressed="false">Still watching</button>' +
+      '<button type="button" data-id="' + id + '" data-v="r" aria-pressed="false">&#10007; Red flag</button></div>' +
+      '<div class="print-mark" data-mark-for="' + id + '"></div>' +
+      '<input type="text" class="note-in" data-id="' + id + '" maxlength="300" placeholder="What I noticed..." aria-label="Notes on ' + esc(name) + '">';
+  }
+
+  function renderSuits() {
+    var n = 0;
+    $('suits').innerHTML = SUITS.map(function (s) {
+      return '<div class="suit"><div class="suit-head"><div class="suit-ic" aria-hidden="true">' + s.icon + '</div>' +
+        '<div><div class="label">' + s.tag + '</div><h2>' + s.title + '</h2></div><p>' + esc(s.intro) + '</p></div>' +
+        s.items.map(function (it) {
+          n++;
+          return '<article class="item" data-id="' + it.id + '">' +
+            '<div class="top"><div><div class="label">' + String(n).padStart(2, '0') + '</div><h3>' + esc(it.name) + '</h3></div>' +
+            (it.deal ? '<span class="deal">Dealbreaker if missing</span>' : '') + '</div>' +
+            '<p class="q">' + esc(it.q) + '</p>' +
+            '<div class="test"><span class="label">Try this</span>' + esc(it.test) + '</div>' +
+            '<div class="flags"><div class="gf"><span class="label">Green flag</span>' + esc(it.g) + '</div>' +
+            '<div class="rf"><span class="label">Red flag</span>' + esc(it.r) + '</div></div>' +
+            choiceHTML(it.id, it.name) + '</article>';
+        }).join('') + '</div>';
+    }).join('');
+  }
+
+  function renderCustom() {
+    $('custom').innerHTML = state.custom.map(function (c) {
+      return '<article class="item" data-id="' + c.id + '"><div class="top"><div><div class="label">Yours</div><h3>' + esc(c.name) + '</h3></div>' +
+        '<button class="linkbtn" type="button" data-remove="' + c.id + '">Remove</button></div>' + choiceHTML(c.id, c.name) + '</article>';
+    }).join('');
+  }
+
+  function renderPeople() {
+    var sel = $('personSelect');
+    sel.innerHTML = state.people.slice().sort(function (a, b) { return b.updated - a.updated; }).map(function (p) {
+      return '<option value="' + p.id + '"' + (p.id === state.current ? ' selected' : '') + '>' + esc(displayName(p)) + '</option>';
+    }).join('');
+  }
+
+  function paint() {
+    var p = current();
+    $('whoInput').value = p.who || '';
+    document.querySelectorAll('.choice button').forEach(function (b) {
+      b.setAttribute('aria-pressed', p.marks[b.dataset.id] === b.dataset.v ? 'true' : 'false');
+    });
+    document.querySelectorAll('.item').forEach(function (el) {
+      var m = p.marks[el.dataset.id];
+      el.classList.toggle('is-g', m === 'g');
+      el.classList.toggle('is-r', m === 'r');
+    });
+    document.querySelectorAll('.print-mark').forEach(function (el) {
+      var m = p.marks[el.dataset.markFor]; el.textContent = m ? LABEL[m] : 'Not yet observed';
+    });
+    document.querySelectorAll('.note-in').forEach(function (el) { el.value = p.notes[el.dataset.id] || ''; });
+    renderPeople();
+    tally();
+  }
+
+  function verdict() {
+    var p = current(), list = allItems(), c = { g: 0, w: 0, r: 0 }, dealRed = [];
+    list.forEach(function (it) {
+      var m = p.marks[it.id];
+      if (m) c[m]++;
+      if (m === 'r' && it.deal) dealRed.push(it.name);
+    });
+    var total = list.length, v;
+    if (!c.g && !c.w && !c.r) {
+      v = { icon: '&#9734;', title: 'Start observing.', text: 'Mark what you notice as the connection unfolds. Your verdict will appear here.' };
+    } else if (c.r) {
+      v = { icon: '&#9876;', title: 'Thank you, next.',
+        text: (dealRed.length ? 'A red flag on ' + dealRed.join(' and ') + ' is a dealbreaker. ' : '') +
+          'This is your Queen of Swords moment. They are showing you who they are while on their best behavior. You don\'t need to wait and see if it gets better. A red flag this early is the answer, and choosing yourself is never the wrong call.' };
+    } else if (c.g === total) {
+      v = { icon: '&#9829;', title: 'They\'ve earned a step closer.',
+        text: 'Every box is green. Beautiful. Let them a little deeper in, and keep observing. Consistency is something proven over time, not in a single week.' };
+    } else {
+      v = { icon: '&#9790;', title: 'Keep pacing.',
+        text: 'No red flags so far, and ' + (total - c.g) + ' ' + (total - c.g === 1 ? 'quality' : 'qualities') + ' still to see. Stay slow and curious. The right person will still be here, and still be consistent, while you take your time.' };
+    }
+    v.counts = c; v.total = total;
+    return v;
+  }
+
+  function tally() {
+    var v = verdict(), c = v.counts, name = displayName(current());
+    $('tWho').textContent = name;
+    $('tG').textContent = c.g + ' of ' + v.total + ' green';
+    $('tW').textContent = c.w + ' watching';
+    $('tR').textContent = c.r + ' red';
+    $('bG').style.width = (c.g / v.total * 100) + '%';
+    $('bR').style.width = (c.r / v.total * 100) + '%';
+    $('vIcon').innerHTML = v.icon;
+    $('vEyebrow').textContent = 'Your reading of ' + ((current().who || '').trim() || 'them');
+    $('vTitle').textContent = v.title;
+    $('vText').textContent = v.text;
+  }
+
+  function summaryText() {
+    var p = current(), v = verdict();
+    var lines = ['THE DISCERNMENT CHECKLIST', 'Person: ' + displayName(p), 'Date: ' + new Date().toLocaleDateString(), '',
+      v.counts.g + ' green  |  ' + v.counts.w + ' watching  |  ' + v.counts.r + ' red  (of ' + v.total + ')', ''];
+    allItems().forEach(function (it) {
+      var m = p.marks[it.id];
+      lines.push('[' + (m ? LABEL[m] : 'Not yet observed') + '] ' + it.name + (it.custom ? ' (my non-negotiable)' : ''));
+      if (p.notes[it.id]) lines.push('    Noticed: ' + p.notes[it.id]);
+    });
+    lines.push('', 'VERDICT: ' + v.title, v.text, '', 'resources.luanaspirits.com/discernment-checklist');
+    return lines.join('\n');
+  }
+
+  /* ---------- Confirm dialog ---------- */
+  var pending = null;
+  function ask(text, fn) { $('confirmText').textContent = text; $('confirmBox').hidden = false; pending = fn; $('confirmYes').focus(); }
+  $('confirmYes').addEventListener('click', function () { $('confirmBox').hidden = true; if (pending) pending(); pending = null; });
+  $('confirmNo').addEventListener('click', function () { $('confirmBox').hidden = true; pending = null; });
+
+  /* ---------- Events ---------- */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.choice button');
+    if (b) {
+      var marks = current().marks, id = b.dataset.id, v = b.dataset.v;
+      if (marks[id] === v) delete marks[id]; else marks[id] = v;
+      save(); paint(); return;
+    }
+    var rm = e.target.closest('[data-remove]');
+    if (rm) {
+      var rid = rm.dataset.remove;
+      state.custom = state.custom.filter(function (c) { return c.id !== rid; });
+      state.people.forEach(function (p) { delete p.marks[rid]; delete p.notes[rid]; });
+      save(); renderCustom(); paint();
+    }
+  });
+
+  document.addEventListener('input', function (e) {
+    if (e.target.classList.contains('note-in')) { current().notes[e.target.dataset.id] = e.target.value; save(); }
+  });
+  $('whoInput').addEventListener('input', function (e) { current().who = e.target.value; save(); renderPeople(); tally(); });
+
+  $('personSelect').addEventListener('change', function (e) { state.current = e.target.value; save(); paint(); });
+
+  $('newPerson').addEventListener('click', function () {
+    var p = blankPerson(); state.people.push(p); state.current = p.id;
+    save(); paint(); $('whoInput').focus();
+  });
+
+  $('addForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var inp = $('addText'), v = inp.value.trim();
+    if (!v) return;
+    state.custom.push({ id: uid('c'), name: v });
+    inp.value = ''; save(); renderCustom(); paint();
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    ask('Clear every mark and note for ' + displayName(current()) + '?', function () {
+      var p = current(); p.marks = {}; p.notes = {};
+      save(); paint(); flash($('actionStatus'), 'Checklist reset.');
+    });
+  });
+
+  $('deleteBtn').addEventListener('click', function () {
+    ask('Delete ' + displayName(current()) + ' and their checklist for good?', function () {
+      state.people = state.people.filter(function (p) { return p.id !== state.current; });
+      if (!state.people.length) state.people.push(blankPerson());
+      state.current = state.people[0].id;
+      save(); paint(); flash($('actionStatus'), 'Deleted.');
+    });
+  });
+
+  $('downloadBtn').addEventListener('click', function () {
+    var blob = new Blob([summaryText()], { type: 'text/plain' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'discernment-checklist-' + (displayName(current()).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'person') + '.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    flash($('actionStatus'), 'Downloaded.');
+  });
+
+  $('printBtn').addEventListener('click', function () { try { window.print(); } catch (e) {} });
+
+  $('copyBtn').addEventListener('click', function () {
+    var msg = $('actionStatus');
+    try {
+      navigator.clipboard.writeText(summaryText()).then(
+        function () { flash(msg, 'Copied. Paste it into your notes.'); },
+        function () { flash(msg, 'Copy was blocked. Try Download instead.'); });
+    } catch (err) { flash(msg, 'Copy was blocked. Try Download instead.'); }
+  });
+
+  /* ---------- Stars ---------- */
+  var sky = $('stars'), frag = document.createDocumentFragment();
+  for (var i = 0; i < 70; i++) {
+    var d = document.createElement('div'), z = Math.random() * 2 + .6;
+    d.className = 'star';
+    d.style.cssText = 'width:' + z + 'px;height:' + z + 'px;left:' + Math.random() * 100 + '%;top:' + Math.random() * 100 + '%;animation-delay:' + Math.random() * 4 + 's';
+    frag.appendChild(d);
+  }
+  sky.appendChild(frag);
+
+  /* ---------- Init ---------- */
+  renderSuits();
+  renderCustom();
+  paint();
+})();
+</script>
+</body>
+</html>
