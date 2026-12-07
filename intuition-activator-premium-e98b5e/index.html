@@ -296,7 +296,7 @@ var IMG = { hero: "data:image/webp;base64,UklGRvg0AQBXRUJQVlA4WAoAAAAQAAAAgwIA5w
 var VIDEO_ID = "DHyuVUk-f6M";
 var LINKS = {
   readings: "https://readings.luanaspirits.com/",
-  clarity: "https://coaching.luanaspirits.com/soul-clarity-session/",
+  clarity: "https://readings.luanaspirits.com/membership/",
   quiz: "https://freebies.luanaspirits.com/soul-connection-quiz/"
 };
 var BOOK = LINKS.readings;
@@ -407,7 +407,8 @@ function topbar() {
 function footer() {
   return '<footer class="wrap"><div class="sig">Luana <em>Spirits</em></div><div>Psychic medium since 2019 · 4,000+ readings</div>' +
     '<div><a href="' + LINKS.readings + '" target="_blank" rel="noopener">readings.luanaspirits.com</a></div>' +
-    '<div style="font-size:12.5px;opacity:.8;max-width:42ch">For reflection and spiritual guidance. Not a substitute for medical, legal or financial advice.</div></footer>';
+    '<div style="font-size:12.5px;opacity:.8;max-width:42ch">For reflection and spiritual guidance. Not a substitute for medical, legal or financial advice.</div>' +
+    '<div style="font-size:12.5px"><a href="https://luanaspirits.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://luanaspirits.com/terms/" target="_blank" rel="noopener">Terms</a></div></footer>';
 }
 function pageHead(eyebrow, title, sub) {
   return '<div class="head" style="margin-top:30px"><div class="eyebrow">' + eyebrow + '</div><h2>' + title + '</h2>' + (sub ? '<p>' + sub + '</p>' : '') + '<div class="rule" style="margin-top:6px"></div></div>';
@@ -849,7 +850,7 @@ function deeper() {
     '<h2>Receive a reading <em>from me.</em></h2>' +
     '<p style="max-width:46ch;color:var(--text)">Your intuition stays yours, always. A reading is simply a gift you can give yourself: a moment to receive, a connection with Spirit, and a healing session in itself. I\'m an evidential reader, so you don\'t need to tell me your story.</p>' +
     '<a class="btn xl" href="' + BOOK + '" target="_blank" rel="noopener">Explore my readings</a><div class="mini" style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;color:var(--lav)">READINGS FROM CA$55</div><div class="sign">with love, Luana</div></div></div></section>' +
-  '<a class="rc" href="' + LINKS.clarity + '" target="_blank" rel="noopener"><span class="ic">☽</span><span><span class="v">Soul Clarity Session<span class="tag">1:1</span></span><br><span class="d">60 minutes, 1:1 with me, for your love life and your next step.</span></span></a>' +
+  '<a class="rc" href="' + LINKS.clarity + '" target="_blank" rel="noopener"><span class="ic">☽</span><span><span class="v">Soul Path Membership<span class="tag">1:1</span></span><br><span class="d">Monthly 1:1 readings with me, for your love life and your next step.</span></span></a>' +
   '</main>';
 }
 
