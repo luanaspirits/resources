@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="While You Wait: a little book of self-love from Luana Spirits, to keep you company while your reading is being channelled.">
+<title>While You Wait: A Little Book of Self-Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #1f1530; --card: rgba(255,255,255,0.06); --card-2: rgba(255,255,255,0.11);
+    --text: #f5eefb; --muted: #c9b8dd; --muted-2: #9d8db5;
+    --gold: #d8b86a; --gold-soft: #ecd9a6; --violet: #b79cf0; --lav: #d9c9f7;
+    --line: rgba(255,255,255,0.13); --line-strong: rgba(216,184,106,0.45);
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    background: radial-gradient(ellipse at 15% 0%, #4a2c6e70 0%, transparent 55%),
+                radial-gradient(ellipse at 90% 12%, #b79cf030 0%, transparent 45%),
+                radial-gradient(ellipse at 50% 105%, #d8b86a26 0%, transparent 55%), var(--bg);
+    background-attachment: fixed;
+    color: var(--text); font-family: 'Jost', sans-serif; font-weight: 300; min-height: 100vh;
+  }
+  #sparkles { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .spark { position: absolute; border-radius: 50%; background: radial-gradient(circle, #fff, var(--lav) 70%, transparent 100%); animation: twinkle 4.5s ease-in-out infinite; box-shadow: 0 0 6px 1px rgba(255,255,255,0.35); }
+  @keyframes twinkle { 0%,100%{opacity:.12;transform:scale(.7);} 50%{opacity:.75;transform:scale(1.25);} }
+  @media (prefers-reduced-motion: reduce) { .spark { animation: none; opacity: .35; } html { scroll-behavior: auto; } }
+  #app { position: relative; z-index: 2; max-width: 680px; margin: 0 auto; padding: 0 20px 70px; }
+  h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--text); font-weight: 600; }
+  h1 { font-size: 34px; line-height: 1.2; margin-bottom: 12px; }
+  h1 em, h2 em { color: var(--lav); font-weight: 500; }
+  h2 { font-size: 26px; line-height: 1.25; margin-bottom: 10px; }
+  h3 { font-size: 17px; margin-bottom: 6px; }
+  p { line-height: 1.8; color: var(--muted); font-size: 15px; margin-bottom: 14px; }
+  p b, li b { color: var(--text); font-weight: 500; }
+  .eyebrow { font-family: 'DM Mono', monospace; font-size: 10.5px; letter-spacing: 2.6px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+  .rule { width: 70px; height: 2px; background: linear-gradient(90deg, var(--gold), var(--violet)); margin: 6px 0 20px; }
+  .center { text-align: center; } .center .rule { margin-left: auto; margin-right: auto; }
+  .hero { padding: 64px 0 26px; text-align: center; }
+  .moon { font-size: 22px; color: var(--gold); letter-spacing: .5em; margin: 6px 0 18px; }
+  .hero p { max-width: 520px; margin: 0 auto 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; margin-bottom: 16px; backdrop-filter: blur(8px); }
+  .card.gold { border-color: var(--line-strong); background: linear-gradient(155deg, rgba(216,184,106,0.10), rgba(183,156,240,0.07)); }
+  .toc { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 26px; }
+  .toc button { text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; color: var(--text); cursor: pointer; font: inherit; transition: border-color .2s, background .2s, transform .2s; }
+  .toc button:hover, .toc button:focus-visible { border-color: var(--line-strong); background: var(--card-2); transform: translateY(-2px); outline: none; }
+  .toc .n { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px; color: var(--gold); display: block; margin-bottom: 6px; }
+  .toc .t { font-family: 'Playfair Display', serif; font-size: 16px; line-height: 1.3; display: block; }
+  .toc .d { font-size: 12.5px; color: var(--muted-2); display: block; margin-top: 4px; line-height: 1.5; }
+  .chapter { display: none; padding-top: 34px; animation: fade .45s ease; }
+  .chapter.on { display: block; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  blockquote { border-left: 2px solid var(--gold); padding: 4px 0 4px 18px; margin: 6px 0 20px; font-family: 'Playfair Display', serif; font-style: italic; font-size: 19px; line-height: 1.5; color: #fff; }
+  blockquote span { display: block; font-family: 'DM Mono', monospace; font-style: normal; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-top: 8px; }
+  .label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2.2px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 8px; }
+  ol.steps { list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 4px 0 12px 44px; color: var(--muted); line-height: 1.7; font-size: 14.5px; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 2px; width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(135deg, var(--gold), var(--violet)); color: #1f1530; font-family: 'Playfair Display', serif; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  .prompt { font-family: 'Playfair Display', serif; font-style: italic; color: var(--gold-soft); font-size: 17px; line-height: 1.5; margin: 0; }
+  .nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 11px 22px; border-radius: 30px; border: 1px solid var(--line-strong); background: transparent; color: var(--gold-soft); font-family: 'DM Mono', monospace; font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; text-decoration: none; transition: background .2s; }
+  .btn:hover, .btn:focus-visible { background: rgba(216,184,106,0.12); outline: none; }
+  .btn.solid { background: linear-gradient(135deg, var(--gold), var(--violet)); color: #1f1530; border: 0; }
+  .reviews { display: grid; gap: 12px; margin: 10px 0 30px; }
+  .rev { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+  .rev .st { color: var(--gold); letter-spacing: 3px; font-size: 13px; }
+  .rev p { font-family: 'Playfair Display', serif; font-style: italic; color: #fff; font-size: 15.5px; line-height: 1.6; margin: 6px 0 6px; }
+  .rev cite { font-family: 'DM Mono', monospace; font-style: normal; font-size: 9.5px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted-2); }
+  .progress { height: 2px; background: var(--line); border-radius: 2px; margin: 0 0 22px; overflow: hidden; }
+  .progress div { height: 100%; background: linear-gradient(90deg, var(--gold), var(--violet)); width: 0; transition: width .4s; }
+  footer { text-align: center; padding-top: 30px; border-top: 1px solid var(--line); margin-top: 40px; }
+  footer .sig { font-family: 'Playfair Display', serif; font-style: italic; font-size: 20px; color: #fff; }
+  footer .role { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin: 6px 0 14px; }
+  footer .links { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 13px; margin-bottom: 12px; }
+  footer a { color: var(--gold-soft); text-decoration: none; }
+  footer .fine { font-size: 11.5px; color: var(--muted-2); line-height: 1.6; max-width: 520px; margin: 8px auto 0; }
+  @media (max-width: 560px) { .toc { grid-template-columns: 1fr; } h1 { font-size: 29px; } h2 { font-size: 23px; } }
+</style>
+</head>
+<body>
+<div id="sparkles" aria-hidden="true"></div>
+<div id="app">
+
+<header class="hero">
+  <div class="eyebrow">A gift while your reading is channelled</div>
+  <h1>While You Wait: <em>A Little Book of Self-Love</em></h1>
+  <div class="moon" aria-hidden="true">✦ ☾ ✦</div>
+  <p>Your reading is on its way. Until it arrives, I made this little book for you: my words, my philosophy, and lines that Spirit has brought through in readings again and again.</p>
+  <p>Open whichever chapter calls to you. There's no right order.</p>
+</header>
+
+<nav class="toc" id="toc" aria-label="Chapters"></nav>
+
+<main id="book">
+
+<section class="chapter" id="c1" data-title="A letter from me" data-desc="Before anything else">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 1 · A letter from me</div>
+  <h2>Hello, <em>beautiful soul</em> 💜</h2><div class="rule"></div>
+  <p>Thank you so much for trusting me to be your reader. I want you to know that the moment you booked, your reading stopped being a question you carry alone.</p>
+  <p>I'm an evidential reader, which means I prefer to know very little before I tune in. I'd rather let Spirit show me. When I sit down with your reading, I connect with your higher self, your spirit guides, and your loved ones and ancestors of the light, always for the highest good of everyone involved.</p>
+  <p>You don't need to do anything to prepare, and you can't do this wrong. But if your heart feels restless while you wait, this little book is here to keep you company.</p>
+  <blockquote>Every reading is a healing session in itself.<span>Something I say to every client</span></blockquote>
+  <p>With love,<br><b>Luana</b></p>
+</section>
+
+<section class="chapter" id="c2" data-title="How I read for you" data-desc="What your reading is, and isn't">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 2 · How I read for you</div>
+  <h2>Clarity, <em>never a cage</em></h2><div class="rule"></div>
+  <p>Readings are never meant to make decisions for you. They give you clarity, so you can move forward from your own power.</p>
+  <p>Spirit reads the energy as it is right now, and free will always plays a part: yours, and everyone else's. So a reading is guidance, never a guarantee. Nothing is doom and gloom, and nothing is set in stone.</p>
+  <p>I was born very logical. It was my own experiences that opened me up, and over the years I've given more than 4,000 readings. What so many of my clients tell me is that the biggest gift isn't a prediction. It's finally understanding the energy, so they can decide from a calmer, more grounded place.</p>
+  <div class="card"><span class="label">If something doesn't resonate</span><p style="margin:0">You can simply leave it. Sometimes our spirit team gives us advice we didn't ask for. You are always the one who decides what's true for you.</p></div>
+</section>
+
+<section class="chapter" id="c3" data-title="A ritual before your reading" data-desc="Five quiet minutes">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 3 · A ritual before your reading</div>
+  <h2>Five <em>quiet minutes</em></h2><div class="rule"></div>
+  <p>Do this once while you wait, and again right before you open your reading. It helps you receive the messages from a softer, more open place.</p>
+  <ol class="steps">
+    <li><b>Find somewhere quiet.</b> Put one hand on your heart and one on your belly.</li>
+    <li><b>Breathe in for four, out for six.</b> Do this five times, letting your shoulders drop a little more each time.</li>
+    <li><b>Say, silently or out loud:</b> "I am open to receiving what is for my highest good."</li>
+    <li><b>Picture a soft violet light</b> around you, gently clearing anything heavy you've been carrying.</li>
+    <li><b>Let your question go.</b> You've asked. Spirit has heard you. You don't have to hold it so tightly anymore.</li>
+  </ol>
+  <div class="card gold"><span class="label">Journal prompt</span><p class="prompt">What would it feel like to trust that the answer is already on its way to me?</p></div>
+</section>
+
+<section class="chapter" id="c4" data-title="The twin flame journey" data-desc="What it really is">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 4 · The twin flame journey</div>
+  <h2>A journey back <em>to self-love</em></h2><div class="rule"></div>
+  <p>"Twin flame" is a label for a type of soulmate connection: one with an intense soul contract and the potential for energetic union. These connections often come with a lot of mirroring, telepathy and signs. They are deeply healing, and when they're aligned, two people grow in the same direction with shared values.</p>
+  <p>The struggles usually come when one or both people are out of alignment with their authentic selves, or carrying wounds that haven't healed yet. That isn't a sign something is wrong with you. It's the part of the journey that brings everything up so it can finally heal.</p>
+  <blockquote>To me, the twin flame path is truly a journey back to self-love: healing yourself, and then manifesting that love in the external.<span>From my readings</span></blockquote>
+  <p>And here is the part I most want you to hear: your healing never depends on anyone else's. It's your own path. You can be in union energy and on your path, regardless of what the other person is doing.</p>
+  <div class="card gold"><span class="label">Journal prompt</span><p class="prompt">Where in my life am I being asked to give myself the love I've been waiting to receive?</p></div>
+</section>
+
+<section class="chapter" id="c5" data-title="When there's silence" data-desc="Distance, no contact, waiting">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 5 · When there's silence</div>
+  <h2>Silence is <em>not a verdict</em></h2><div class="rule"></div>
+  <p>So many of the readings I channel come from the same place: someone went quiet, and the silence feels unbearable. Over and over, Spirit shows me that withdrawal usually comes from the other person's own wound: fear, self-protection, an old pain this connection touched.</p>
+  <blockquote>The times when we want to isolate ourselves the most are often when we most need support.<span>From my readings</span></blockquote>
+  <p>That doesn't make the silence hurt any less. But it means you don't have to read it as a statement about your worth. Hold the love, and give it time, while you keep most of your energy, at least 80 percent, on yourself.</p>
+  <blockquote>Your connection as a whole is bigger than any temporary setback.<span>From my readings</span></blockquote>
+  <div class="card gold"><span class="label">Journal prompt</span><p class="prompt">If I knew this silence wasn't about my worth, what would I do with my energy today?</p></div>
+</section>
+
+<section class="chapter" id="c6" data-title="Triggers are doorways" data-desc="When it all comes up at once">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 6 · Triggers are doorways</div>
+  <h2>What hurts is <em>asking to be healed</em></h2><div class="rule"></div>
+  <p>A soul connection has a way of amplifying everything. Old insecurities, childhood wounds, things you thought you'd moved past. It can feel like every emotion is turned up by ten.</p>
+  <p>When we allow ourselves to feel our emotions, they naturally move through their own cycle and transform on their own. You don't have to force yourself to feel better. And if shame shows up, that's normal too. Meet it with the same compassion you so freely give to everyone else.</p>
+  <blockquote>This emotional wave will pass. It won't feel this heavy forever.<span>From my readings</span></blockquote>
+  <ol class="steps">
+    <li><b>Name it.</b> "I'm feeling triggered right now," without judging yourself.</li>
+    <li><b>Find it in your body.</b> Your chest, your throat, your stomach. Breathe into that spot.</li>
+    <li><b>Ask your inner child:</b> "What do you need from me right now?" Then give it to her.</li>
+  </ol>
+</section>
+
+<section class="chapter" id="c7" data-title="Your worth is not up for debate" data-desc="Read this one twice">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 7 · Your worth is not up for debate</div>
+  <h2>Someone else's choices <em>never measure you</em></h2><div class="rule"></div>
+  <p>Your conscious mind may already know this isn't about your worth. But your inner child might not feel that way yet, and that part of you deserves extra tenderness right now.</p>
+  <blockquote>A person who is aligned gives you love effortlessly. Someone who is misaligned will always be married to their patterns, and that has nothing to do with you.<span>From my readings</span></blockquote>
+  <p>So much of what I see in readings is a divine feminine being initiated into her own worth: learning to feel beautiful again, to take care of her needs, to believe she deserves pleasure and happiness. If that's you, Spirit would want me to tell you: this might be your origin story, not your ending.</p>
+  <blockquote>How you choose to respond is the most important part: how deeply you can love yourself, and advocate for what you deserve.<span>From my readings</span></blockquote>
+  <div class="card gold"><span class="label">Journal prompt</span><p class="prompt">What would I stop accepting if I truly believed I deserved consistent, effortless love?</p></div>
+</section>
+
+<section class="chapter" id="c8" data-title="Signs &amp; your intuition" data-desc="Songs, numbers, nudges">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 8 · Signs &amp; your intuition</div>
+  <h2>Spirit is <em>always speaking</em></h2><div class="rule"></div>
+  <p>Signs come in so many forms: a song that plays at exactly the right moment, repeating numbers, a dream, a name you keep hearing. Spirit often shows me songs in readings, and I always encourage people to go and listen to the lyrics. There can be messages waiting inside them.</p>
+  <p>One gentle note: you don't need to ask the universe for confirmation over and over. If something is true, it will become apparent. Releasing control is part of the practice.</p>
+  <div class="card"><span class="label">A little practice while you wait</span><p style="margin:0">Each night, write down one sign, synchronicity or intuitive nudge you noticed that day, without analyzing it. When your reading arrives, look back at your list. You might be surprised what lines up.</p></div>
+</section>
+
+<section class="chapter" id="c9" data-title="When your reading arrives" data-desc="How to receive it">
+  <div class="progress"><div></div></div>
+  <div class="eyebrow">Chapter 9 · When your reading arrives</div>
+  <h2>Read it <em>slowly</em></h2><div class="rule"></div>
+  <ol class="steps">
+    <li><b>Give yourself a quiet moment.</b> Do the five-minute ritual from Chapter 3 first if you can.</li>
+    <li><b>Read it once just to feel it.</b> Then come back a day or two later. So many clients tell me it means more each time.</li>
+    <li><b>Notice what lands in your body.</b> That's often your intuition saying "yes."</li>
+    <li><b>Leave what doesn't resonate.</b> You always decide what's true for you.</li>
+    <li><b>Reply and tell me what resonated.</b> Spirit shows me impressions, not your life story, so your backstory helps me understand what a symbol meant for you.</li>
+  </ol>
+  <div class="card gold center">
+    <span class="label">If you'd love ongoing support</span>
+    <h3>The Soul Path Membership</h3>
+    <p style="margin-bottom:6px">Monthly 1:1 readings, energy healing and live calls with me, so you're never navigating this alone. It begins with your Union Blueprint, my most in-depth reading.</p>
+    <a class="btn solid" href="https://readings.luanaspirits.com/membership/">Explore the membership</a>
+  </div>
+</section>
+
+<div class="nav" id="nav" hidden>
+  <button class="btn" id="prev" type="button">← Previous</button>
+  <button class="btn" id="contents" type="button">All chapters</button>
+  <button class="btn" id="next" type="button">Next →</button>
+</div>
+</main>
+
+<section style="margin-top:46px">
+  <div class="center"><div class="eyebrow">Kind words</div><h2>From people who <em>waited, too</em></h2><div class="rule"></div></div>
+  <div class="reviews">
+    <div class="rev"><div class="st" aria-label="5 stars">★★★★★</div><p>I was spiraling about my connection, but the clarity she brought me completely settled things for me. Everything resonated, made total sense, and confirmed my intuition.</p><cite>Etsy review · Apr 2026</cite></div>
+    <div class="rev"><div class="st" aria-label="5 stars">★★★★★</div><p>One of the most spiritual, profound, detailed readings I have ever had! I actually go back and read my readings over and over again, and the more I read, the greater the clarification.</p><cite>In-depth reading client</cite></div>
+    <div class="rev"><div class="st" aria-label="5 stars">★★★★★</div><p>For me, the reading was incredibly healing and gave me the strength to stay connected to my intuition.</p><cite>Etsy review · Aug 2026</cite></div>
+    <div class="rev"><div class="st" aria-label="5 stars">★★★★★</div><p>She is so accurate it blows me away every time. She is so kind and caring when she delivers the messages to you.</p><cite>Etsy review · Jun 2026</cite></div>
+  </div>
+</section>
+
+<footer>
+  <div class="sig">With love, Luana Spirits 💜</div>
+  <div class="role">Psychic Medium · Akashic Records Reader · Energy Healer</div>
+  <div class="links">
+    <a href="https://luanaspirits.com">luanaspirits.com</a>
+    <a href="https://readings.luanaspirits.com/">Readings</a>
+    <a href="https://www.tiktok.com/@luanaspirits" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/luanaspirits" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <div style="font-size:13px;color:var(--muted)">Questions? luana@luanaspirits.com</div>
+  <p class="fine">Readings are for spiritual guidance and personal growth, and are not a substitute for therapy or medical, psychological, legal or financial advice. If you are struggling, please reach out to someone you trust or a local support line.</p>
+  <p class="fine">&copy; 2026 Luana Spirits Consulting. All rights reserved.</p>
+</footer>
+</div>
+
+<script>
+(function () {
+  var sp = document.getElementById('sparkles');
+  for (var i = 0; i < 36; i++) {
+    var s = document.createElement('div'); s.className = 'spark';
+    var z = 1 + Math.random() * 2.4;
+    s.style.cssText = 'width:' + z + 'px;height:' + z + 'px;left:' + Math.random() * 100 + '%;top:' + Math.random() * 100 + '%;animation-delay:' + Math.random() * 4.5 + 's';
+    sp.appendChild(s);
+  }
+  var chs = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var toc = document.getElementById('toc'), nav = document.getElementById('nav');
+  var cur = -1;
+  chs.forEach(function (c, i) {
+    var b = document.createElement('button'); b.type = 'button';
+    b.innerHTML = '<span class="n">Chapter ' + (i + 1) + '</span><span class="t">' + c.dataset.title + '</span><span class="d">' + c.dataset.desc + '</span>';
+    b.addEventListener('click', function () { show(i); });
+    toc.appendChild(b);
+    c.querySelector('.progress div').style.width = ((i + 1) / chs.length * 100) + '%';
+  });
+  function show(i) {
+    chs.forEach(function (c) { c.classList.remove('on'); });
+    cur = i; chs[i].classList.add('on'); nav.hidden = false;
+    document.getElementById('prev').style.visibility = i === 0 ? 'hidden' : 'visible';
+    document.getElementById('next').style.visibility = i === chs.length - 1 ? 'hidden' : 'visible';
+    chs[i].scrollIntoView({ block: 'start' });
+  }
+  document.getElementById('prev').addEventListener('click', function () { if (cur > 0) show(cur - 1); });
+  document.getElementById('next').addEventListener('click', function () { if (cur < chs.length - 1) show(cur + 1); });
+  document.getElementById('contents').addEventListener('click', function () { toc.scrollIntoView({ block: 'start' }); });
+})();
+</script>
+</body>
+</html>
