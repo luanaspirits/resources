@@ -389,7 +389,7 @@ app.addEventListener('click',e=>{
   if(b.id==='reset'){showConfirm();return}
   if(b.id==='copy'){copyMap();return}
   if(b.id==='dl'){download();return}
-  if(b.id==='print'){try{window.print()}catch(err){toast('Printing isn\'t available here. Use Download or Copy instead.')}return}
+  if(b.id==='print'){if(framed){toast('Printing works on the website version. Use Copy for now.');return}try{window.print()}catch(err){toast('Printing isn\'t available here. Use Download or Copy instead.')}return}
 });
 app.addEventListener('keydown',e=>{if(e.key!=='Enter')return;if(e.target.id==='cn'){e.preventDefault();app.querySelector('[data-add=need]').click()}if(e.target.id==='ct'){e.preventDefault();app.querySelector('[data-add=trig]').click()}});
 
@@ -423,7 +423,9 @@ function mapText(){
 }
 function toast(m){const t=document.getElementById('toast');if(t)t.textContent=m}
 async function copyMap(){try{await navigator.clipboard.writeText(mapText());toast("Copied. Paste it into your notes or journal.")}catch(err){toast("Copying isn't available here. Try Download, or take a screenshot.")}}
+const framed=(()=>{try{return window.self!==window.top}catch(e){return true}})();
 function download(){
+  if(framed){toast("Downloading works on the website version. Use Copy for now, or take a screenshot.");return}
   try{const blob=new Blob([mapText()],{type:'text/plain;charset=utf-8'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download='My-Needs-Map.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast("Downloaded. Keep it somewhere you'll see it.")}
   catch(err){toast("Downloading isn't available here. Try Copy, or take a screenshot.")}
 }
