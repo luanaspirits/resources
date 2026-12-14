@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Needs Map</title>
+<meta name="claude:search" content="A gentle, psychology-informed guided tool for when you can't stop thinking about someone. Step by step it explains why the mind ruminates, maps the emotional needs behind a daydream, builds if-then replacement plans, an inner child check-in, self-compassion practice, a 7-day plan and a daily check-in, all saved on your own device. Includes a 60-second quick reset. Soft violet and lavender journaling app style.">
+<meta name="description" content="A gentle guided tool for when you can't stop thinking about your person. Understand the rumination, map your needs, and build a loving plan to meet them. By Luana Spirits.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe7fb,#1c1230);--card:light-dark(#ffffff,#2a1c45);--ink:light-dark(#2b1d47,#f1eafc);--soft:light-dark(#6c5a8f,#c4b3e3);--v:light-dark(#7b4bc4,#b892f2);--on:light-dark(#ffffff,#1c1230);--v2:light-dark(#ece2fa,#3b2761);--gold:light-dark(#9a7426,#e3c27f);--line:light-dark(#d9caf1,#4a3573)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 12px}
+h1{font-size:clamp(38px,8vw,52px)}h2{font-size:clamp(30px,6.5vw,40px)}h3{font-size:26px;color:var(--v)}
+p{margin:0 0 14px}
+button,textarea,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--v);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:620px;margin:0 auto;padding:20px 16px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.brand{font-family:"Cormorant Garamond",serif;font-size:21px;font-style:italic;color:var(--v)}
+.qbtn{border:1.5px solid var(--v);background:transparent;color:var(--v);border-radius:999px;padding:9px 16px;min-height:44px;font-weight:700;font-size:15px;cursor:pointer;white-space:nowrap}
+.qbtn:hover{background:var(--v2)}
+.dots{display:flex;gap:5px;margin:0 0 16px}
+.dots i{flex:1;height:5px;border-radius:3px;background:var(--line);transition:background .4s}
+.dots i.on{background:var(--v)}
+.card{background:var(--card);border-radius:28px;padding:26px 22px 24px;box-shadow:0 12px 40px -18px rgba(76,40,140,.35);animation:rise .5s ease}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.flame{display:block;width:min(140px,38vw);margin:0 auto 10px}
+.flame .f1{animation:flick 4s ease-in-out infinite;transform-origin:50% 100%}
+.flame .f2{animation:flick 3s ease-in-out infinite reverse;transform-origin:50% 100%}
+@keyframes flick{50%{transform:scale(1.05,.95)}}
+.lead{font-size:18px;color:var(--soft)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--gold);margin-bottom:6px}
+.note{background:var(--v2);border-radius:18px;padding:14px 16px;margin:16px 0;font-size:16px}
+.sci{border:1.5px solid var(--line);border-radius:18px;padding:0 16px;margin:10px 0}
+.sci summary{cursor:pointer;padding:14px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:44px}
+.sci summary::after{content:"+";color:var(--v);font-size:22px;line-height:1}
+.sci[open] summary::after{content:"−"}
+.sci p{font-size:16px}
+.sci .src{font-size:14px;color:var(--soft);font-style:italic}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:4px}
+label.l{display:block;font-size:15px;font-weight:700;margin:16px 0 6px}
+textarea,input[type=text],input[type=time],select{width:100%;font-size:16px;border:1.5px solid var(--line);background:transparent;border-radius:16px;padding:12px 14px;resize:vertical}
+select{background:var(--card)}
+textarea{min-height:120px}
+textarea:focus,input:focus,select:focus{border-color:var(--v);outline:none}
+input[type=range]{width:100%;accent-color:var(--v);height:32px}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.big{font-family:"Cormorant Garamond",serif;font-size:44px;color:var(--v);line-height:1;text-align:center}
+.nav{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{flex:1 1 140px;min-height:50px;border-radius:999px;border:0;background:var(--v);color:var(--on);font-weight:700;cursor:pointer;padding:12px 20px;font-size:16px}
+.btn.ghost{background:transparent;color:var(--v);border:1.5px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:9px 15px;min-height:44px;cursor:pointer;font-size:15px;transition:all .2s;text-align:left}
+.chip.on{background:var(--v);border-color:var(--v);color:var(--on)}
+.chip.add::before{content:"+ ";color:var(--v);font-weight:700}
+.group{font-size:13px;font-weight:700;color:var(--soft);margin-top:14px}
+.row{display:flex;gap:8px;margin-top:8px}.row input{flex:1}
+.need{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+.need small{display:block;color:var(--soft);font-size:14px;margin-bottom:6px}
+.slot{margin:6px 0}
+.pick button{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:transparent;border-radius:18px;padding:14px 16px;margin:8px 0;cursor:pointer;font-size:16px;line-height:1.5}
+.pick button.on{border-color:var(--v);background:var(--v2)}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0;text-align:center}
+.steps3 div{background:var(--v2);border-radius:16px;padding:12px 6px;font-size:14px}
+.steps3 b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--v)}
+.ifthen{background:var(--v2);border-radius:18px;padding:14px;margin:10px 0}
+.ifthen .w{font-weight:700;margin-bottom:6px}
+.day{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0}
+.day:first-child{border-top:0}
+.day input[type=checkbox]{width:26px;height:26px;accent-color:var(--v);flex:none;margin-top:2px}
+.day .dn{font-size:13px;font-weight:700;color:var(--gold)}
+.day input[type=text]{padding:8px 12px;border-radius:12px;margin-top:4px}
+.map{border:1.5px solid var(--line);border-radius:22px;padding:18px;margin:16px 0}
+.map h3{font-size:23px;margin:16px 0 4px}.map h3:first-child{margin-top:0}
+.map ul{margin:0 0 6px;padding-left:20px}
+.map .q{font-style:italic;color:var(--soft)}
+.meter{height:8px;border-radius:4px;background:var(--line);margin:4px 0 8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--v)}
+.aff{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;line-height:1.3;text-align:center;margin:20px 4px}
+.sig{text-align:center;font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--v);margin-top:8px}
+.toast{min-height:22px;text-align:center;font-size:14px;color:var(--v);margin-top:8px}
+.breath{width:170px;height:170px;margin:14px auto;border-radius:50%;background:radial-gradient(circle,var(--v) 0%,var(--v2) 72%);display:grid;place-items:center;color:var(--on);font-weight:700;text-align:center;padding:20px;transform:scale(.62);transition:transform 2.2s ease-in-out}
+.breath.in{transform:scale(1)}
+.timer{text-align:center;color:var(--soft);font-size:15px}
+.bars{display:flex;align-items:flex-end;gap:5px;height:110px;margin:12px 0 4px;border-bottom:1px solid var(--line)}
+.bars div{flex:1;background:var(--v);border-radius:6px 6px 0 0;min-height:4px;position:relative}
+.bars span{position:absolute;top:-18px;left:0;right:0;text-align:center;font-size:11px;color:var(--soft)}
+.saved{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+footer{max-width:620px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--soft);text-align:center}
+footer a{color:var(--v)}
+@media print{body{background:#fff;color:#000}.top,.dots,.nav,footer,.toast,.saved,.noprint{display:none!important}.card{box-shadow:none;padding:0}.map{border:0;padding:0}}
+</style>
+<div class="wrap">
+  <div class="top"><span class="brand">Luana Spirits</span><button class="qbtn" id="quick">60s quick reset</button></div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <main id="app" aria-live="polite"><div class="card"><h1>My Needs Map</h1><p class="lead">Loading your gentle practice...</p></div></main>
+  <p class="saved" id="savedline"></p>
+</div>
+<footer>
+  <p>Everything you write is saved only in this browser, on this device. Nothing is sent to anyone, including me. Clearing your browser data erases it, so download or copy your map to keep it safe.</p>
+  <p>This tool is for reflection and personal growth, and it isn't a substitute for therapy or medical advice. If these thoughts are affecting your sleep, work or daily life, or you're feeling hopeless, please reach out to a mental health professional or someone you trust.</p>
+  <p><a href="https://www.skool.com/union/">The Soul Path Circle</a> · <a href="https://luanaspirits.com/privacy/">Privacy</a> · <a href="https://luanaspirits.com/terms/">Terms</a></p>
+  <p>&copy; 2026 Luana Spirits Consulting</p>
+</footer>
+<script>
+{
+const KEY='lsNeedsMap.v1';
+const flame='<svg class="flame" viewBox="0 0 120 120" aria-hidden="true"><defs><radialGradient id="g" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#e3c27f" stop-opacity=".55"/><stop offset="1" stop-color="#b892f2" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="70" r="55" fill="url(#g)"/><path class="f1" d="M60 18c14 22 30 36 30 60a30 30 0 0 1-60 0c0-16 10-26 16-36 2 10 6 14 10 16-2-14 0-28 4-40z" fill="#7b4bc4"/><path class="f2" d="M60 52c8 12 16 20 16 32a16 16 0 0 1-32 0c0-10 8-18 16-32z" fill="#c9a7f5"/><path d="M60 72c4 6 7 10 7 15a7 7 0 0 1-14 0c0-5 3-9 7-15z" fill="#e3c27f"/></svg>';
+
+const NEED_GROUPS={
+"Connection":["Love","Companionship","Being understood","Belonging","Physical affection"],
+"Safety":["Safety and security","Comfort","Stability","Reassurance"],
+"Worth":["Feeling chosen","Attention","Feeling special","Feeling desired","Being valued"],
+"Aliveness":["Adventure","Fun and play","Positive focus","Hope and something to look forward to","Growth and expansion"]
+};
+const NEEDS={
+"Love":["Write myself a love letter","Call someone who loves me","Plan a self date I'd look forward to"],
+"Companionship":["Plan a coffee date with a friend","Join a class or group that meets weekly","Walk while on the phone with a friend"],
+"Being understood":["Journal what I really feel, without editing","Talk with a friend who truly gets me","Share what I'm going through in the Soul Path Circle"],
+"Belonging":["Show up to a community call","Volunteer somewhere that matters to me","Reconnect with family or an old friend"],
+"Physical affection":["Book a massage","Hug someone I love a little longer","Give myself a slow hand or foot massage with oil"],
+"Safety and security":["Create a calming bedtime ritual","Hand on heart, breathe and tell myself I'm safe","Make one corner of my home a sanctuary"],
+"Comfort":["A warm bath with soft music","Cozy blanket and a favourite film","Cook something nourishing just for me"],
+"Stability":["Create a simple morning routine","Plan my week every Sunday","Move my body at the same time each day"],
+"Reassurance":["Reread kind messages people have sent me","Write a list of times things worked out","Ask a friend to remind me what they love about me"],
+"Feeling chosen":["Say yes to the next invitation I get","Choose myself in one small decision today","Spend time with someone who always shows up for me"],
+"Attention":["Ask a friend for a real, unhurried catch-up","Share something I made with people who cheer me on","Give myself 20 phone-free minutes of full attention"],
+"Feeling special":["Dress up just for me","Buy myself flowers","Celebrate a small win out loud"],
+"Feeling desired":["Wear something that makes me feel radiant","Dance to music that makes me feel sensual","Take photos of myself on a day I feel beautiful"],
+"Being valued":["Write down 10 things I bring to people's lives","Ask for what I need clearly in one situation","Notice and receive one compliment fully"],
+"Adventure":["Plan a solo day trip somewhere new","Try a new café, trail or neighbourhood","Sign up for something I've never done"],
+"Fun and play":["Dance around my kitchen","Host a game night","Do one thing today purely because it's fun"],
+"Positive focus":["Start a project that excites me","Write down three things I'm proud of","Make a vision board for my own life"],
+"Hope and something to look forward to":["Put a fun plan on my calendar this month","Make a list of 10 things I want to experience in 2027","Plan a trip I'd love, for me"],
+"Growth and expansion":["Learn a new skill or take a class","Read a book that stretches me","Set one meaningful goal that's just mine"]
+};
+const GENERIC=["Journal about this need for 10 minutes","Ask a friend to help me with this","Schedule one small step this week"];
+const TRIGGERS=["Travelling or exploring","At bedtime","First thing in the morning","Scrolling social media","Hearing a song","Seeing couples","Feeling lonely or bored","Special dates or anniversaries","After pulling cards or a reading","When something good happens","Checking their profile","When I'm stressed"];
+const FEELINGS=["Warm","Safe","Excited","Peaceful","Seen","Alive","Wanted","Hopeful","Then sad","Then anxious","Then empty"];
+const REFRAMES=[
+"Of course I'm thinking of them. My heart is looking for something it needs. I can give some of that to myself today.",
+"This is a well-worn pathway, not a failure. Every time I meet myself with kindness, I'm building a new one.",
+"I don't need to push this thought away. I can let it float by like a cloud and gently come back to me.",
+"Wanting love is human and beautiful. I'm allowed to want it and still feel whole right now."
+];
+const AFF="I am allowed to want love, and I am allowed to feel whole right now. I meet my own needs with tenderness, and I grow alongside my union.";
+
+const blank=()=>({v:1,step:0,intensity:6,freq:"",triggers:[],customTrig:[],dream:"",feelings:[],needs:[],customNeeds:[],met:{},ideas:{},childAge:"",childNeed:"",childLetter:"",reframe:-1,ownReframe:"",plan:{},winTime:"20:00",winMins:"15",signs:"",becoming:"",week:[],log:[],savedAt:""});
+let S=blank(),store=true;
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){store=false}
+let tmr=null;
+function persist(){clearTimeout(tmr);tmr=setTimeout(()=>{S.savedAt=new Date().toLocaleString('en-CA',{dateStyle:'medium',timeStyle:'short'});try{localStorage.setItem(KEY,JSON.stringify(S));line()}catch(e){store=false;line()}},350)}
+const savedline=document.getElementById('savedline');
+function line(){savedline.textContent=store?(S.savedAt?'Saved on this device · '+S.savedAt:''):'Saving isn\'t available in this browser. Copy or download your map before you leave.'}
+
+const app=document.getElementById('app'),dots=document.getElementById('dots');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sugg=n=>NEEDS[n]||GENERIC;
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const allTrig=()=>S.triggers;
+const ideasFlat=()=>S.needs.flatMap(n=>(S.ideas[n]||[]).filter(x=>x&&x.trim()));
+const needList=()=>S.needs.length?S.needs.slice(0,2).join(' and ').toLowerCase():'connection';
+const STEPS=11;
+const fmtT=t=>{if(!t)return 'my window';const[h,m]=t.split(':').map(Number);return ((h%12)||12)+':'+String(m).padStart(2,'0')+(h<12?' a.m.':' p.m.')};
+
+function drawDots(){dots.innerHTML=S.step>0&&S.step<STEPS?Array.from({length:STEPS-1},(_,i)=>`<i class="${i<S.step?'on':''}"></i>`).join(''):''}
+const nav=(next='Continue',dis=false)=>`<div class="nav"><button class="btn ghost" data-go="${S.step-1}">Back</button><button class="btn" data-go="${S.step+1}" ${dis?'disabled':''}>${next}</button></div>`;
+const eb=(n,t)=>`<div class="eyebrow">Step ${n} of 9 · ${t}</div>`;
+const sci=(title,body,src)=>`<details class="sci"><summary>${title}</summary>${body}<p class="src">${src}</p></details>`;
+const chip=(k,v,on)=>`<button class="chip ${on?'on':''}" data-tog="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(v)}</button>`;
+
+function weekBuild(){
+  const ids=ideasFlat();const pool=ids.length?ids:GENERIC;
+  const w=[];for(let i=0;i<6;i++)w.push({t:pool[i%pool.length],d:false});
+  w.push({t:"Reread my Needs Map and notice what has softened this week",d:false});
+  S.week=w;
+}
+
+const screens=[
+/* 0 welcome */
+()=>{const has=S.needs.length||S.dream;return `<div class="card">${flame}<div class="eyebrow">A gentle guided practice</div><h1>My Needs Map</h1>
+<p class="lead">For the moments when your mind keeps drifting back to your person, and you're ready to bring that beautiful energy home to you.</p>
+<p>This isn't about shutting down your feelings or giving up on love. It's about understanding what your mind is doing, discovering what your heart is really asking for, and building a loving plan to give it to yourself now, so you can grow alongside your union instead of waiting on it.</p>
+<div class="note"><b>What you'll leave with:</b> your personal Needs Map, if-then plans for the moments the thoughts show up, a 7-day starter plan and a daily check-in to watch the pull soften over time.</div>
+<p style="font-size:16px;color:var(--soft)">Takes about 20 minutes. Your answers save as you go, on this device only, so you can pause and come back.</p>
+<div class="nav">${has?`<button class="btn" data-go="${Math.max(1,Math.min(10,S.resume||1))}">Continue where I left off</button><button class="btn ghost" data-go="10">See my map</button><button class="btn ghost" id="daily">Daily check-in</button>`:`<button class="btn" data-go="1">Begin</button>`}</div>
+${has?`<div class="nav"><button class="btn ghost" id="reset">Start a fresh map</button></div>`:''}</div>`},
+
+/* 1 understand */
+()=>`<div class="card">${eb(1,'Understand')}<h2>First, nothing is wrong with you</h2>
+<p>What you're experiencing has a name: <b>rumination</b>, a loop of repetitive thinking about the same person or situation. It's one of the most common human experiences after an uncertain or painful connection, and there is nothing to be ashamed of.</p>
+<p>We are wired to attach to people for safety. As babies we were 100% dependent on our caregivers, and that programming doesn't switch off at 18. When a bond feels uncertain, your brain fixates on that person to try to create safety again.</p>
+<p>Tap each card to see what the research says about what's happening inside you.</p>
+${sci('Your attachment system is switched on','<p>Attachment researchers, beginning with John Bowlby, describe an attachment system that activates whenever a bond feels threatened. When it\'s activated, your mind keeps scanning for the person, replaying memories and imagining reunion. It\'s an ancient survival response, not a character flaw.</p>','Attachment theory: John Bowlby, Mary Ainsworth')}
+${sci('Why hot and cold makes it stronger','<p>When affection comes unpredictably, sometimes warm, sometimes distant, the brain learns to watch even harder. Behavioural science calls this intermittent reinforcement: rewards that arrive on an unpredictable schedule create the strongest, most persistent habits. That\'s why mixed signals can feel more consuming than steady love.</p>','Behavioural research on variable reinforcement schedules')}
+${sci('Love lives in the reward system','<p>Brain imaging studies of people longing for someone after a breakup show activity in the reward and motivation regions of the brain, the same circuitry involved in craving. Longing for your person is partly a biological craving. That\'s why willpower alone can feel so hard.</p>','Helen Fisher and colleagues, 2010, Journal of Neurophysiology')}
+${sci('Repetition builds the road','<p>Every time a thought repeats, the neural pathway behind it gets stronger and faster, like a path worn through grass. After a year, your mind goes there automatically. The good news: the same neuroplasticity means new paths can be built, and unused ones fade.</p>','Neuroplasticity and Hebbian learning: "neurons that fire together wire together"')}
+${sci('Why "stop thinking about him" backfires','<p>In the famous "white bear" experiments, people told not to think of a white bear thought of it more, especially afterwards. Trying to suppress a thought keeps your brain checking for it. This is why cold turkey usually fails, and why we\'ll work with the thought instead of against it.</p>','Daniel Wegner and colleagues, 1987, ironic process theory')}
+<div class="note">So the path forward isn't force. It's curiosity. The thought is trying to meet a need. When you meet that need in other ways, the thought naturally loses its grip.</div>
+${nav("This makes sense")}</div>`,
+
+/* 2 check-in */
+()=>`<div class="card">${eb(2,'Check in')}<h2>Where are you right now?</h2>
+<p>A quick, honest snapshot. This becomes your starting point, so you can see the pull soften over the coming weeks.</p>
+<label class="l" for="intensity">How strong is the pull toward them today?</label>
+<div class="big" id="ival">${S.intensity}</div>
+<input type="range" min="0" max="10" id="intensity" data-k="intensity" value="${S.intensity}">
+<div class="scale"><span>0 · barely there</span><span>10 · all-consuming</span></div>
+<label class="l" for="freq">Roughly how often do they come to mind each day?</label>
+<select id="freq" data-k="freq">${['','A few times','Many times','Almost constantly','It comes in waves'].map(o=>`<option ${S.freq===o?'selected':''} value="${o}">${o||'Choose one'}</option>`).join('')}</select>
+<label class="l">When does the daydream or thought loop usually start?</label>
+<p style="font-size:15px;color:var(--soft);margin:0">These are your <b>cues</b>. Habits always start with a cue, so knowing yours is powerful. Tap all that fit.</p>
+<div class="chips">${[...TRIGGERS,...S.customTrig].map(t=>chip('triggers',t,S.triggers.includes(t))).join('')}</div>
+<div class="row"><input type="text" id="ct" placeholder="Add your own moment" aria-label="Add your own moment"><button class="qbtn" data-add="trig">Add</button></div>
+${nav()}</div>`,
+
+/* 3 daydream */
+()=>`<div class="card">${eb(3,'Notice')}<h2>What are you imagining?</h2>
+<p>Describe the daydream or thought loop in your own words. Where are you? What's happening? What are you doing together? What does it feel like?</p>
+<textarea data-k="dream" placeholder="For example: when I travel, I picture them right beside me. We're exploring the city together, laughing over dinner, holding hands as we walk...">${esc(S.dream)}</textarea>
+<label class="l">How do you feel inside the daydream, and right after it?</label>
+<div class="chips">${FEELINGS.map(f=>chip('feelings',f,S.feelings.includes(f))).join('')}</div>
+${sci('Why writing it down helps','<p>Putting feelings into words calms the emotional brain. Expressive writing research shows that writing about emotional experiences helps people make sense of them and feel less consumed by them over time.</p>','James Pennebaker, expressive writing research')}
+<p style="font-size:15px;color:var(--soft);margin-top:10px">Write it with love. You're not confessing anything. You're simply noticing.</p>
+${nav()}</div>`,
+
+/* 4 needs */
+()=>`<div class="card">${eb(4,'Name')}<h2>What need is the daydream meeting?</h2>
+<p>Read back what you imagined. When you picture this union, what does it give you? Tap every need that feels true. Trust what lights up in your body.</p>
+${Object.entries(NEED_GROUPS).map(([g,l])=>`<div class="group">${g}</div><div class="chips">${l.map(n=>chip('needs',n,S.needs.includes(n))).join('')}</div>`).join('')}
+${S.customNeeds.length?`<div class="group">My own</div><div class="chips">${S.customNeeds.map(n=>chip('needs',n,S.needs.includes(n))).join('')}</div>`:''}
+<div class="row"><input type="text" id="cn" placeholder="Something else? e.g. Feeling free" aria-label="Add your own need"><button class="qbtn" data-add="need">Add</button></div>
+${sci('Every daydream carries a real need','<p>Psychologists who study motivation find that we all share core emotional needs, like connection, safety, worth and growth. Schema therapy describes how needs that weren\'t fully met in childhood stay hungry in adulthood. Your daydream isn\'t random. It\'s a map pointing to what you\'re longing for.</p>','Self-determination theory: Deci and Ryan. Schema therapy: Jeffrey Young')}
+${sci('Why travel daydreams are so common','<p>The self-expansion model shows we\'re drawn to partners partly because they expand our world with new experiences and identities. When you imagine them on your adventures, part of you is longing for that expansion. You can give yourself that expansion directly, and research shows doing novel, exciting things lifts mood and connection.</p>','Arthur and Elaine Aron, self-expansion model')}
+${nav('Continue',!S.needs.length)}</div>`,
+
+/* 5 meet */
+()=>`<div class="card">${eb(5,'Nourish')}<h2>How can I meet these needs now?</h2>
+<p>Instead of asking "how do I stop this behaviour," we ask: what can I <b>add</b> to my life that meets these needs and brings me stability?</p>
+<div class="note">Habits don't disappear when we remove them. They change when we keep the cue and the reward, and replace the routine. The reward here is the need. Your new routines are below.</div>
+${S.needs.map((n,ni)=>{const v=S.ideas[n]||['','',''];const m=S.met[n]??3;return `<div class="need"><h3>${esc(n)}</h3>
+<label class="l" style="margin-top:4px" for="m${ni}">How met is this need in my life right now? <b id="mv${ni}">${m}</b>/10</label>
+<input type="range" min="0" max="10" id="m${ni}" data-met="${ni}" value="${m}">
+<small>Ways I can give myself ${esc(n.toLowerCase())} in real life</small>
+${[0,1,2].map(i=>`<div class="slot"><input type="text" data-idea="${ni}:${i}" value="${esc(v[i]||'')}" placeholder="Idea ${i+1}${i?' (optional)':''}" aria-label="${esc(n)} idea ${i+1}"></div>`).join('')}
+<div class="chips">${sugg(n).map(s=>`<button class="chip add" data-sug="${ni}" data-t="${esc(s)}">${esc(s)}</button>`).join('')}</div></div>`}).join('')}
+${sci('Action first, feelings follow','<p>Behavioural activation, one of the best-researched approaches for low mood, shows that doing meaningful, nourishing activities often comes before feeling better, not after. Small and real beats big and someday.</p>','Behavioural activation research')}
+${nav()}</div>`,
+
+/* 6 inner child */
+()=>`<div class="card">${eb(6,'Inner child')}<h2>Check in with little you</h2>
+<p>It almost always goes back to an inner child wound, or a need that wasn't fully met when you were young. The longing you feel now is often a much older longing, wearing a new face.</p>
+<p>Close your eyes. Take a breath. Picture yourself as a little girl, at whatever age comes up first.</p>
+<label class="l" for="ca">How old is she, and what is she doing?</label>
+<input type="text" id="ca" data-k="childAge" value="${esc(S.childAge)}" placeholder="e.g. She's about 7, sitting on the stairs waiting">
+<div class="note"><b>Ask her gently:</b> "Sweetheart, when did you first feel like you had to wait for someone else to give you ${esc(needList())}? What did you need back then that you didn't get?"</div>
+<label class="l" for="cnd">What she needed</label>
+<textarea id="cnd" data-k="childNeed" style="min-height:90px" placeholder="She needed someone to...">${esc(S.childNeed)}</textarea>
+<label class="l" for="cl">Now answer her as the loving adult you are today</label>
+<textarea id="cl" data-k="childLetter" placeholder="Dear little me, I'm here now. I'll...">${esc(S.childLetter)}</textarea>
+${sci('Why this works','<p>Approaches like schema therapy and Internal Family Systems work with the younger parts of us directly. When the adult self offers the care that was missing, the old alarm gets quieter. You become the safe person your nervous system was searching for.</p>','Schema therapy: Jeffrey Young. Internal Family Systems: Richard Schwartz')}
+${nav()}</div>`,
+
+/* 7 grace */
+()=>`<div class="card">${eb(7,'Grace')}<h2>When the thought comes back</h2>
+<p>It will come back sometimes, and that's okay. Let go of trying so hard not to think about them. If it comes up, it comes up. What matters is how you meet yourself.</p>
+${sci('Self-criticism keeps the loop going','<p>Research on rumination shows that brooding, especially when it\'s mixed with self-judgement, keeps people stuck longer. Self-compassion does the opposite: it calms the threat response and makes it easier to move on. "Stop, stop, you\'re doing it wrong" adds a second layer of pain on top of the first.</p>','Susan Nolen-Hoeksema on rumination. Kristin Neff on self-compassion')}
+<div class="steps3"><div><b>Notice</b>"There's that thought."</div><div><b>Name</b>"I'm craving ${esc(S.needs[0]?S.needs[0].toLowerCase():'a need')}."</div><div><b>Nurture</b>Do one thing from my plan.</div></div>
+<h3 style="font-size:24px;margin-top:18px">Soften the thought</h3>
+<p style="font-size:16px">A gentle technique called <b>cognitive defusion</b> creates a little space between you and the thought. Instead of "I miss him and I'll never feel okay," try:</p>
+<div class="note"><i>"I'm noticing my mind is telling the story that I need them to feel okay."</i><br><br>The thought is still there, but now you're the one watching it, not the one drowning in it.</div>
+<p style="font-size:14px;color:var(--soft)">From Acceptance and Commitment Therapy (Steven Hayes).</p>
+<h3 style="font-size:24px;margin-top:18px">Choose your words</h3>
+<p>What will you say to yourself instead of "stop, stop"?</p>
+<div class="pick">${REFRAMES.map((r,i)=>`<button data-rf="${i}" class="${S.reframe===i?'on':''}" aria-pressed="${S.reframe===i}">${r}</button>`).join('')}</div>
+<label class="l" for="own">Or write your own</label>
+<textarea id="own" data-k="ownReframe" style="min-height:80px" placeholder="My own loving words...">${esc(S.ownReframe)}</textarea>
+${nav()}</div>`,
+
+/* 8 plan */
+()=>{const ids=[...new Set(ideasFlat())];const opts=ids.length?ids:GENERIC;const trig=allTrig().length?allTrig():["The thought shows up"];return `<div class="card">${eb(8,'My plan')}<h2>My replacement plan</h2>
+<p>Here's where it all comes together. Instead of fighting the thought, you'll decide in advance what you'll do when it shows up.</p>
+${sci('Why if-then plans work','<p>When people make specific "if this happens, then I will do that" plans, called implementation intentions, they\'re significantly more likely to follow through than with goals alone. The decision is already made, so your brain doesn\'t have to fight in the moment.</p>','Peter Gollwitzer and Paschal Sheeran, 2006 review of 94 studies')}
+<h3 style="font-size:24px;margin-top:16px">1. My if-then plans</h3>
+${trig.map((t,ti)=>`<div class="ifthen"><div class="w">When: ${esc(t)}</div><label class="l" style="margin:4px 0" for="p${ti}">I will...</label><select id="p${ti}" data-plan="${esc(t)}"><option value="">Choose a loving action</option>${opts.map(o=>`<option ${S.plan[t]===o?'selected':''}>${esc(o)}</option>`).join('')}<option ${S.plan[t]==='Hand on heart, take 3 slow sighs and name my need'?'selected':''}>Hand on heart, take 3 slow sighs and name my need</option><option ${S.plan[t]==='Open this page and do the quick reset'?'selected':''}>Open this page and do the quick reset</option></select></div>`).join('')}
+<h3 style="font-size:24px;margin-top:20px">2. My daydream window</h3>
+<p style="font-size:16px">Instead of fighting the thoughts all day, give them a home. Choose a daily window when you're fully allowed to think about them, journal or feel it all. Outside that window, when a thought arrives, tell it kindly: "I'll give you my full attention at ${esc(fmtT(S.winTime))}."</p>
+<div class="row"><div style="flex:1"><label class="l" for="wt">Time</label><input type="time" id="wt" data-k="winTime" value="${esc(S.winTime)}"></div><div style="flex:1"><label class="l" for="wm">Length</label><select id="wm" data-k="winMins">${['10','15','20','30'].map(m=>`<option ${S.winMins===m?'selected':''} value="${m}">${m} minutes</option>`).join('')}</select></div></div>
+<p style="font-size:14px;color:var(--soft);margin-top:8px">Based on the "worry period" technique (Thomas Borkovec), which helps people feel less controlled by repetitive thoughts. Many find they need the window less and less.</p>
+<h3 style="font-size:24px;margin-top:20px">3. My signs and readings rhythm</h3>
+<p style="font-size:16px">If checking for signs or pulling cards about them has become part of the loop, a gentle rhythm can help. There's no wrong answer here.</p>
+<div class="pick">${['Keep as it is, it feels supportive','Once a week, with intention','A 30-day pause while I focus on me','I\'ll decide as I go'].map(o=>`<button data-signs="${esc(o)}" class="${S.signs===o?'on':''}" aria-pressed="${S.signs===o}">${esc(o)}</button>`).join('')}</div>
+<h3 style="font-size:24px;margin-top:20px">4. Who I'm becoming</h3>
+<p style="font-size:16px">Now go after your deepest desires in an empowered way. Not waiting, not repeating old patterns. Who are you becoming in 2027, with or alongside this union?</p>
+<textarea data-k="becoming" placeholder="In 2027 I am becoming a woman who...">${esc(S.becoming)}</textarea>
+<div class="nav"><button class="btn ghost" data-go="7">Back</button><button class="btn" id="tow">Build my 7-day plan</button></div></div>`},
+
+/* 9 week */
+()=>{if(!S.week.length)weekBuild();return `<div class="card">${eb(9,'Begin')}<h2>My first 7 days</h2>
+<p>One small, loving action a day, built from your own ideas. Edit any day, and tick it off as you go. This saves on your device, so come back to it all week.</p>
+${sci('Why 7 small days','<p>Habit research shows new behaviours form through repetition in a consistent context, not through intensity. A week of tiny actions starts to wear a new path, and every repetition makes it a little more automatic.</p>','Wendy Wood and Phillippa Lally, habit formation research')}
+<div class="map">${S.week.map((d,i)=>`<div class="day"><input type="checkbox" data-wd="${i}" ${d.d?'checked':''} aria-label="Day ${i+1} done"><div style="flex:1"><div class="dn">Day ${i+1}</div><input type="text" data-wt="${i}" value="${esc(d.t)}" aria-label="Day ${i+1} action"></div></div>`).join('')}</div>
+<div class="nav"><button class="btn ghost" id="rebuild">Rebuild from my ideas</button></div>
+${nav('See my Needs Map')}</div>`},
+
+/* 10 final */
+()=>{const rf=S.ownReframe.trim()||(S.reframe>-1?REFRAMES[S.reframe]:REFRAMES[0]);const plans=Object.entries(S.plan).filter(([,a])=>a);return `<div class="card">${flame}<div class="eyebrow">Your map</div><h2>My Needs Map</h2>
+<p class="lead noprint">This is what your heart has been asking for, and your plan to give it to yourself. Save it somewhere you'll see it.</p>
+<div class="map" id="mapbox">
+<h3>Where I started</h3><p>Pull toward them: <b>${S.intensity}/10</b>${S.freq?` · ${esc(S.freq.toLowerCase())} a day`:''}</p>
+${S.dream.trim()?`<h3>What I imagine</h3><p class="q">${esc(S.dream.trim())}</p>`:''}
+${S.needs.length?`<h3>What my heart is asking for</h3>`:''}
+${S.needs.map(n=>{const ids=(S.ideas[n]||[]).filter(x=>x&&x.trim());const m=S.met[n]??3;return `<p style="margin:10px 0 0"><b>${esc(n)}</b> <span style="color:var(--soft);font-size:14px">· met ${m}/10 today</span></p><div class="meter"><i style="width:${m*10}%"></i></div>${ids.length?`<ul>${ids.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`}).join('')}
+${S.childNeed.trim()||S.childLetter.trim()?`<h3>For my inner child</h3>${S.childNeed.trim()?`<p class="q">She needed: ${esc(S.childNeed.trim())}</p>`:''}${S.childLetter.trim()?`<p>${esc(S.childLetter.trim())}</p>`:''}`:''}
+<h3>When the thought returns</h3><p>Notice. Name the need. Nurture myself.</p><p class="q">"${esc(rf)}"</p>
+${plans.length?`<h3>My if-then plans</h3><ul>${plans.map(([t,a])=>`<li>When ${esc(t.toLowerCase())}, I will ${esc(a.charAt(0).toLowerCase()+a.slice(1))}</li>`).join('')}</ul>`:''}
+<h3>My daydream window</h3><p>${esc(S.winMins)} minutes at ${esc(fmtT(S.winTime))} each day</p>
+${S.signs?`<h3>Signs and readings</h3><p>${esc(S.signs)}</p>`:''}
+${S.becoming.trim()?`<h3>Who I'm becoming</h3><p>${esc(S.becoming.trim())}</p>`:''}
+${S.week.length?`<h3>My first 7 days</h3><ul>${S.week.map((d,i)=>`<li>Day ${i+1}: ${esc(d.t)}${d.d?' ✓':''}</li>`).join('')}</ul>`:''}
+</div>
+<p class="aff">"${AFF}"</p>
+<div class="nav"><button class="btn" id="dl">Download my map</button><button class="btn ghost" id="copy">Copy</button><button class="btn ghost" id="print">Print or save as PDF</button></div>
+<div class="toast" id="toast"></div>
+<div class="nav"><button class="btn" id="daily">Start my daily check-in</button><button class="btn ghost" data-go="2">Edit my answers</button></div>
+<div class="sig">With love, Luana 💜</div></div>`}
+];
+
+function dailyScreen(){
+  const t=today();const e=S.log.find(x=>x.d===t);const p=e?e.p:5;
+  const last=S.log.slice(-14);
+  const done=S.week.filter(d=>d.d).length;
+  app.innerHTML=`<div class="card"><div class="eyebrow">Daily check-in</div><h2>How's your heart today?</h2>
+  <p>One minute a day. Rate the pull, do one loving action, and watch the line soften over time.</p>
+  <label class="l" for="dp">The pull toward them today</label>
+  <div class="big" id="dpv">${p}</div>
+  <input type="range" min="0" max="10" id="dp" value="${p}">
+  <div class="scale"><span>0 · barely there</span><span>10 · all-consuming</span></div>
+  <div class="nav"><button class="btn" id="logit">${e?'Update today':'Save today'}</button></div>
+  <div class="toast" id="toast"></div>
+  ${last.length?`<h3 style="font-size:24px;margin-top:14px">Your last ${last.length} check-in${last.length>1?'s':''}</h3><p style="font-size:14px;color:var(--soft)">Starting point: ${S.intensity}/10</p><div class="bars">${last.map(x=>`<div style="height:${Math.max(4,x.p*10)}%" title="${x.d}"><span>${x.p}</span></div>`).join('')}</div><p style="font-size:14px;color:var(--soft)">Some days will be higher. That's normal. Look at the overall direction, not one day.</p>`:''}
+  ${S.week.length?`<h3 style="font-size:24px;margin-top:14px">My 7 days · ${done} of 7 done</h3><div class="map" style="margin-top:6px">${S.week.map((d,i)=>`<div class="day"><input type="checkbox" data-wd="${i}" ${d.d?'checked':''} aria-label="Day ${i+1} done"><div><div class="dn">Day ${i+1}</div>${esc(d.t)}</div></div>`).join('')}</div>`:''}
+  ${done===7?`<div class="note">You finished your first week. Beautiful. Build a fresh 7 days from your map whenever you're ready.</div><div class="nav"><button class="btn ghost" id="newweek">Build my next 7 days</button></div>`:''}
+  <div class="nav"><button class="btn ghost" data-go="10">My Needs Map</button><button class="btn ghost" data-go="0">Home</button></div>
+  <div class="sig">With love, Luana 💜</div></div>`;
+  dots.innerHTML='';window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function render(keep){drawDots();const y=window.scrollY;app.innerHTML=screens[S.step]();if(keep)window.scrollTo(0,y);else window.scrollTo({top:0,behavior:'smooth'})}
+
+/* inputs */
+app.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.dataset.k){S[t.dataset.k]=t.type==='range'?+t.value:t.value;if(t.id==='intensity')document.getElementById('ival').textContent=t.value}
+  else if(t.dataset.idea){const[ni,i]=t.dataset.idea.split(':').map(Number);const n=S.needs[ni];(S.ideas[n]=S.ideas[n]||['','',''])[i]=t.value}
+  else if(t.dataset.met){const n=S.needs[+t.dataset.met];S.met[n]=+t.value;document.getElementById('mv'+t.dataset.met).textContent=t.value}
+  else if(t.dataset.plan!==undefined){S.plan[t.dataset.plan]=t.value}
+  else if(t.dataset.wt){S.week[+t.dataset.wt].t=t.value}
+  else if(t.dataset.wd){S.week[+t.dataset.wd].d=t.checked}
+  else if(t.id==='dp'){document.getElementById('dpv').textContent=t.value}
+  else return;
+  persist();
+});
+app.addEventListener('change',e=>{const t=e.target;if(t.dataset.wd){S.week[+t.dataset.wd].d=t.checked;persist();if(document.getElementById('logit'))dailyScreen()}});
+
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.go!==undefined){S.step=Math.max(0,Math.min(screens.length-1,+b.dataset.go));if(S.step>0)S.resume=S.step;persist();render();return}
+  if(b.dataset.tog){const k=b.dataset.tog,v=b.dataset.v;S[k]=S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];persist();render(true);return}
+  if(b.dataset.add==='need'){const v=document.getElementById('cn').value.trim();if(v&&!S.customNeeds.includes(v)&&!NEEDS[v]){S.customNeeds.push(v);S.needs.push(v)}persist();render(true);return}
+  if(b.dataset.add==='trig'){const v=document.getElementById('ct').value.trim();if(v&&!S.customTrig.includes(v)&&!TRIGGERS.includes(v)){S.customTrig.push(v);S.triggers.push(v)}persist();render(true);return}
+  if(b.dataset.sug!==undefined){const n=S.needs[+b.dataset.sug];const arr=S.ideas[n]=S.ideas[n]||['','',''];if(arr.includes(b.dataset.t))return;const i=arr.findIndex(x=>!x||!x.trim());arr[i>-1?i:2]=b.dataset.t;persist();render(true);return}
+  if(b.dataset.rf!==undefined){S.reframe=+b.dataset.rf;persist();render(true);return}
+  if(b.dataset.signs!==undefined){S.signs=b.dataset.signs;persist();render(true);return}
+  if(b.id==='tow'){if(!S.week.length)weekBuild();S.step=9;S.resume=9;persist();render();return}
+  if(b.id==='rebuild'){weekBuild();persist();render(true);return}
+  if(b.id==='newweek'){weekBuild();persist();dailyScreen();return}
+  if(b.id==='daily'){dailyScreen();return}
+  if(b.id==='logit'){const p=+document.getElementById('dp').value,t=today();const e2=S.log.find(x=>x.d===t);if(e2)e2.p=p;else S.log.push({d:t,p});S.log.sort((a,c)=>a.d<c.d?-1:1);persist();dailyScreen();setTimeout(()=>{const x=document.getElementById('toast');if(x)x.textContent='Saved. Thank you for showing up for yourself today.'},50);return}
+  if(b.id==='reset'){showConfirm();return}
+  if(b.id==='copy'){copyMap();return}
+  if(b.id==='dl'){download();return}
+  if(b.id==='print'){try{window.print()}catch(err){toast('Printing isn\'t available here. Use Download or Copy instead.')}return}
+});
+app.addEventListener('keydown',e=>{if(e.key!=='Enter')return;if(e.target.id==='cn'){e.preventDefault();app.querySelector('[data-add=need]').click()}if(e.target.id==='ct'){e.preventDefault();app.querySelector('[data-add=trig]').click()}});
+
+function showConfirm(){
+  app.innerHTML=`<div class="card"><h2>Start a fresh map?</h2><p>This clears everything saved on this device, including your check-ins. If you want to keep your current map, download or copy it first.</p>
+  <div class="nav"><button class="btn ghost" data-go="0">Keep my map</button><button class="btn" id="yesreset">Yes, start fresh</button></div></div>`;
+  document.getElementById('yesreset').onclick=()=>{S=blank();try{localStorage.removeItem(KEY)}catch(e){}S.savedAt='';line();render()};
+}
+
+function mapText(){
+  const rf=S.ownReframe.trim()||(S.reframe>-1?REFRAMES[S.reframe]:REFRAMES[0]);
+  const L=[];
+  L.push("MY NEEDS MAP","");
+  L.push("Where I started: pull "+S.intensity+"/10"+(S.freq?", "+S.freq.toLowerCase()+" a day":""),"");
+  if(S.triggers.length)L.push("My cues: "+S.triggers.join(", "),"");
+  if(S.dream.trim())L.push("What I imagine:",S.dream.trim(),"");
+  if(S.needs.length){L.push("WHAT MY HEART IS ASKING FOR");S.needs.forEach(n=>{const ids=(S.ideas[n]||[]).filter(x=>x&&x.trim());L.push(n+" (met "+(S.met[n]??3)+"/10)");ids.forEach(x=>L.push("  • "+x))});L.push("")}
+  if(S.childAge.trim())L.push("Little me: "+S.childAge.trim());
+  if(S.childNeed.trim())L.push("She needed: "+S.childNeed.trim());
+  if(S.childLetter.trim())L.push("My words to her: "+S.childLetter.trim());
+  if(S.childAge.trim()||S.childNeed.trim()||S.childLetter.trim())L.push("");
+  L.push("WHEN THE THOUGHT RETURNS","Notice. Name the need. Nurture myself.","\""+rf+"\"","");
+  const plans=Object.entries(S.plan).filter(([,a])=>a);
+  if(plans.length){L.push("MY IF-THEN PLANS");plans.forEach(([t,a])=>L.push("  • When "+t.toLowerCase()+", I will "+a.charAt(0).toLowerCase()+a.slice(1)));L.push("")}
+  L.push("My daydream window: "+S.winMins+" minutes at "+fmtT(S.winTime)+" each day","");
+  if(S.signs)L.push("Signs and readings: "+S.signs,"");
+  if(S.becoming.trim())L.push("Who I'm becoming:",S.becoming.trim(),"");
+  if(S.week.length){L.push("MY FIRST 7 DAYS");S.week.forEach((d,i)=>L.push("  [ ] Day "+(i+1)+": "+d.t));L.push("")}
+  L.push("\""+AFF+"\"","","With love, Luana 💜","resources.luanaspirits.com/needs-map/");
+  return L.join("\n");
+}
+function toast(m){const t=document.getElementById('toast');if(t)t.textContent=m}
+async function copyMap(){try{await navigator.clipboard.writeText(mapText());toast("Copied. Paste it into your notes or journal.")}catch(err){toast("Copying isn't available here. Try Download, or take a screenshot.")}}
+function download(){
+  try{const blob=new Blob([mapText()],{type:'text/plain;charset=utf-8'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download='My-Needs-Map.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast("Downloaded. Keep it somewhere you'll see it.")}
+  catch(err){toast("Downloading isn't available here. Try Copy, or take a screenshot.")}
+}
+
+/* quick reset */
+let qt=null;
+function quickReset(){
+  clearInterval(qt);
+  app.innerHTML=`<div class="card"><div class="eyebrow">Quick reset · 1 of 3</div><h2>Breathe with me</h2>
+  <p>You caught the thought. That's already the work. No shame, just breath.</p>
+  <p style="font-size:15px;color:var(--soft)">This is a <b>physiological sigh</b>: two inhales through the nose, then a long, slow exhale through the mouth. Studies show a few minutes of this kind of breathing can calm the nervous system and lift mood.</p>
+  <div class="breath" id="orb">Get ready</div><p class="timer" id="tm">5 slow sighs</p>
+  <div class="nav"><button class="btn ghost" id="qback">Back</button><button class="btn" id="qn1">Next</button></div></div>`;
+  dots.innerHTML='';
+  const orb=document.getElementById('orb'),tm=document.getElementById('tm');
+  const seq=[["Inhale",'in',2],["Sip in a little more",'in',1],["Long exhale",'',4]];
+  let round=0,i=0;
+  const step=()=>{if(round>=5){orb.textContent='Beautiful';orb.classList.remove('in');tm.textContent='Notice how your body feels now.';return}const[s,c,d]=seq[i];orb.textContent=s;orb.classList.toggle('in',c==='in');tm.textContent='Sigh '+(round+1)+' of 5';i++;if(i===seq.length){i=0;round++}qt=setTimeout(step,d*1000)};
+  qt=setTimeout(step,900);
+}
+function quickNeed(){
+  clearTimeout(qt);
+  const list=[...new Set([...S.needs,...Object.values(NEED_GROUPS).flat()])];
+  app.innerHTML=`<div class="card"><div class="eyebrow">Quick reset · 2 of 3</div><h2>Name the need</h2>
+  <p>Say it softly: <i>"I'm noticing my mind is reaching for them."</i> Now ask: what is it really trying to give me right now?</p>
+  <div class="chips">${list.map(n=>`<button class="chip" data-qn="${esc(n)}">${esc(n)}</button>`).join('')}</div>
+  <div class="nav"><button class="btn ghost" id="qback">Back</button></div></div>`;
+}
+function quickAct(n){
+  const mine=(S.ideas[n]||[]).filter(x=>x&&x.trim());
+  const opts=[...new Set([...mine,...sugg(n)])];
+  app.innerHTML=`<div class="card"><div class="eyebrow">Quick reset · 3 of 3</div><h2>Pick one loving action</h2>
+  <p>You're craving <b>${esc(n.toLowerCase())}</b>. That makes so much sense. Choose one small way to give it to yourself today.</p>
+  <div class="pick">${opts.map(o=>`<button data-qa="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+  <div class="nav"><button class="btn ghost" id="qback">Back</button></div></div>`;
+}
+function quickDone(a){
+  app.innerHTML=`<div class="card">${flame}<h2>You came back to you</h2>
+  <p class="lead">Your next step: <b>${esc(a)}</b></p>
+  <p>If the thought returns, that's okay. Notice it, name the need, nurture yourself. Each time, the new pathway gets a little stronger.</p>
+  ${sci('Urges are waves','<p>Cravings and urges rise, peak and pass, usually within minutes, if we don\'t feed them or fight them. Riding the wave instead of reacting is called urge surfing, and every wave you ride makes the next one smaller.</p>','Alan Marlatt, urge surfing')}
+  <div class="sig">With love, Luana 💜</div>
+  <div class="nav"><button class="btn" id="qback">Back to my map</button></div></div>`;
+}
+document.getElementById('quick').addEventListener('click',quickReset);
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='qn1')quickNeed();
+  else if(b.dataset.qn!==undefined)quickAct(b.dataset.qn);
+  else if(b.dataset.qa!==undefined)quickDone(b.dataset.qa);
+  else if(b.id==='qback'){clearTimeout(qt);render()}
+});
+
+line();
+S.step=0;render();
+}
+</script>
+</body>
+</html>
